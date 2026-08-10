@@ -75,7 +75,7 @@ export function LearnerJourney() {
           <div className="pointer-events-none absolute left-0 right-0 top-8 hidden h-px origin-left bg-black/10 md:block">
             <div
               data-journey-line
-              className="h-full origin-left bg-gradient-to-r from-teal-mist via-champagne to-teal-mist"
+              className="h-full origin-left bg-gradient-to-r from-cpm via-overlap to-caipm"
             />
           </div>
 
@@ -84,10 +84,10 @@ export function LearnerJourney() {
               <article
                 key={stage.id}
                 data-journey-card
-                className="rounded-2xl border border-line bg-white/80 p-5 backdrop-blur-md"
+                className="rounded-2xl border border-line bg-gradient-to-br from-white via-sky-wash/40 to-mint-wash/50 p-5 shadow-sm backdrop-blur-md"
               >
                 <div className="flex items-center gap-3">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-full border border-champagne/40 bg-champagne/10 text-xs font-semibold text-champagne">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-cpm to-caipm text-xs font-semibold text-white shadow-sm">
                     {String(i + 1).padStart(2, "0")}
                   </span>
                   <h3 className="font-display text-xl text-ivory">{stage.name}</h3>

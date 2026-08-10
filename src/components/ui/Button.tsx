@@ -15,9 +15,9 @@ export function Button({
       className={cn(
         "inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne",
         variant === "primary" &&
-          "bg-champagne text-ink-deep hover:bg-champagne-soft",
+          "bg-gradient-to-r from-cpm to-caipm text-white hover:brightness-105",
         variant === "secondary" &&
-          "border border-line bg-white/80 text-ivory hover:border-champagne/45 hover:bg-white",
+          "border border-cpm/25 bg-white/90 text-cpm-deep hover:border-caipm/40 hover:bg-mint-wash/60",
         variant === "ghost" && "text-mist hover:text-ivory",
         className,
       )}

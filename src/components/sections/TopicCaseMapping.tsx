@@ -50,12 +50,24 @@ export function TopicCaseMapping() {
           {rows.map((row, i) => (
             <Reveal key={row.id} delay={Math.min(i * 0.03, 0.18)}>
               <GlassCard className="h-full">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-champagne">
+                  <div className="flex flex-wrap items-center gap-2">
+                  <span
+                    className={`text-[11px] font-semibold uppercase tracking-[0.16em] ${
+                      row.program === "CPM" ? "text-cpm-deep" : "text-caipm-deep"
+                    }`}
+                  >
                     {row.program}
                   </span>
                   {row.source ? (
-                    <span className="rounded-md border border-line bg-white/80 px-2 py-0.5 text-[10px] uppercase tracking-[0.12em] text-teal-mist">
+                    <span
+                      className={`rounded-md border px-2 py-0.5 text-[10px] uppercase tracking-[0.12em] ${
+                        row.source === "PSPO" || row.source === "Both"
+                          ? "border-overlap/30 bg-overlap/15 text-overlap-deep"
+                          : row.program === "CPM"
+                            ? "border-cpm/25 bg-cpm/10 text-cpm-deep"
+                            : "border-caipm/25 bg-caipm/10 text-caipm-deep"
+                      }`}
+                    >
                       {row.source === "Both"
                         ? "AIPMM + PSPO"
                         : row.source === "PSPO"

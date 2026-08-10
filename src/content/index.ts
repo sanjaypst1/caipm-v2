@@ -4,3 +4,4 @@ export { approachBeats } from "./approach";
 export { topicMaps } from "./topicMaps";
 export { industries, caseStudyApproach, topicDemos } from "./industries";
 export { learnerJourney, stakeholderValue, finalOutputs } from "./journey";
+export { programmeMap } from "./programmeMap";

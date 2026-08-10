@@ -1,17 +1,28 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #f3f6f8;
+  --ink: #f4f8fb;
   --ink-elevated: #ffffff;
-  --ink-deep: #142029;
-  --ivory: #142029;
-  --mist: #5a6a73;
-  --champagne: #9a7a3d;
-  --champagne-soft: #b08f4c;
-  --teal-mist: #2f6f6c;
-  --line: rgba(20, 32, 41, 0.1);
-  --surface: rgba(255, 255, 255, 0.78);
-  --surface-strong: rgba(255, 255, 255, 0.92);
+  --ink-deep: #132033;
+  --ivory: #132033;
+  --mist: #4f6270;
+  --champagne: #c9852a;
+  --champagne-soft: #e0a045;
+  --teal-mist: #0f766e;
+  --cpm: #2563aa;
+  --cpm-soft: #4f8fd0;
+  --cpm-deep: #1a4f8a;
+  --caipm: #0d9488;
+  --caipm-soft: #2dd4bf;
+  --caipm-deep: #0f766e;
+  --overlap: #d97706;
+  --overlap-deep: #b45309;
+  --coral: #e11d48;
+  --sky-wash: #dbeafe;
+  --mint-wash: #ccfbf1;
+  --line: rgba(19, 32, 51, 0.1);
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-strong: rgba(255, 255, 255, 0.95);
   --background: var(--ink);
   --foreground: var(--ivory);
 }
@@ -27,6 +38,17 @@
   --color-champagne: var(--champagne);
   --color-champagne-soft: var(--champagne-soft);
   --color-teal-mist: var(--teal-mist);
+  --color-cpm: var(--cpm);
+  --color-cpm-soft: var(--cpm-soft);
+  --color-cpm-deep: var(--cpm-deep);
+  --color-caipm: var(--caipm);
+  --color-caipm-soft: var(--caipm-soft);
+  --color-caipm-deep: var(--caipm-deep);
+  --color-overlap: var(--overlap);
+  --color-overlap-deep: var(--overlap-deep);
+  --color-coral: var(--coral);
+  --color-sky-wash: var(--sky-wash);
+  --color-mint-wash: var(--mint-wash);
   --color-line: var(--line);
   --color-surface: var(--surface);
   --color-surface-strong: var(--surface-strong);
@@ -40,9 +62,10 @@ html {
 
 body {
   background:
-    radial-gradient(1100px 560px at 8% -8%, rgba(47, 111, 108, 0.14), transparent 55%),
-    radial-gradient(900px 480px at 92% 0%, rgba(154, 122, 61, 0.12), transparent 52%),
-    linear-gradient(180deg, #f7fafb 0%, #eef3f5 42%, #f5f8f9 100%);
+    radial-gradient(1000px 520px at 6% -6%, rgba(37, 99, 170, 0.16), transparent 55%),
+    radial-gradient(900px 480px at 94% 4%, rgba(13, 148, 136, 0.14), transparent 52%),
+    radial-gradient(700px 420px at 50% 100%, rgba(217, 119, 6, 0.1), transparent 55%),
+    linear-gradient(180deg, #f7fbff 0%, #eef7f5 45%, #fff8f0 100%);
   color: var(--foreground);
   font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   min-height: 100%;
@@ -54,14 +77,14 @@ body {
 }
 
 ::selection {
-  background: rgba(154, 122, 61, 0.28);
+  background: rgba(37, 99, 170, 0.22);
   color: var(--ink-deep);
 }
 
 .site-grid {
   background-image:
-    linear-gradient(rgba(20, 32, 41, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(20, 32, 41, 0.035) 1px, transparent 1px);
+    linear-gradient(rgba(37, 99, 170, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 148, 136, 0.04) 1px, transparent 1px);
   background-size: 72px 72px;
   mask-image: radial-gradient(ellipse at center, black 28%, transparent 78%);
 }

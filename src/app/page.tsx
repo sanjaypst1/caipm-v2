@@ -3,6 +3,7 @@ import { CaseStudyApproach } from "@/components/sections/CaseStudyApproach";
 import { IndustryAdaptation } from "@/components/sections/IndustryAdaptation";
 import { LearnerJourney } from "@/components/sections/LearnerJourney";
 import { LearningApproach } from "@/components/sections/LearningApproach";
+import { ProgrammeInfographic } from "@/components/sections/ProgrammeInfographic";
 import { ProposalSnapshot } from "@/components/sections/ProposalSnapshot";
 import {
   ProgrammeOutcomes,
@@ -15,6 +16,7 @@ export default function HomePage() {
     <>
       <Hero />
       <ProposalSnapshot />
+      <ProgrammeInfographic />
       <LearningApproach />
       <TopicCaseMapping />
       <CaseStudyApproach />

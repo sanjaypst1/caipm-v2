@@ -67,14 +67,21 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mt-12 grid max-w-3xl gap-3 sm:grid-cols-3"
         >
-          {heroContent.highlights.map((item) => (
+          {heroContent.highlights.map((item, i) => {
+            const tones = [
+              "border-cpm/25 bg-cpm/10 text-cpm-deep",
+              "border-caipm/25 bg-caipm/10 text-caipm-deep",
+              "border-overlap/30 bg-overlap/10 text-overlap-deep",
+            ];
+            return (
             <li
               key={item}
-              className="rounded-xl border border-line bg-white/75 px-4 py-3 text-sm text-mist shadow-sm"
+              className={`rounded-xl border px-4 py-3 text-sm font-medium shadow-sm ${tones[i % tones.length]}`}
             >
               {item}
             </li>
-          ))}
+            );
+          })}
         </motion.ul>
       </div>
     </section>

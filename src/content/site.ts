@@ -7,6 +7,7 @@ export const siteMeta = {
 
 export const navSections = [
   { id: "snapshot", label: "Overview" },
+  { id: "map", label: "Programme Map" },
   { id: "approach", label: "Approach" },
   { id: "topics", label: "Topics" },
   { id: "case-studies", label: "Case Studies" },
@@ -22,7 +23,7 @@ export const heroContent = {
   positioning:
     "AIPMM CPM and CAIPM—taught through industry scenarios, and sharpened with Professional Scrum Product Owner practices for value, backlog, and evidence-based decisions.",
   primaryCta: { label: "Explore the programmes", href: "#snapshot" },
-  secondaryCta: { label: "See the topics", href: "#topics" },
+  secondaryCta: { label: "See the programme map", href: "#map" },
   highlights: [
     "CPM + CAIPM dual tracks",
     "Industry case studies",

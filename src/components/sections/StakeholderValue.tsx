@@ -16,9 +16,16 @@ export function StakeholderValue() {
         </Reveal>
 
         <div className="mt-12 grid gap-4 md:grid-cols-2">
-          {stakeholderValue.groups.map((group, i) => (
+          {stakeholderValue.groups.map((group, i) => {
+            const tones = [
+              "border-cpm/20 bg-cpm/10",
+              "border-caipm/20 bg-caipm/10",
+              "border-overlap/25 bg-overlap/10",
+              "border-coral/20 bg-coral/10",
+            ];
+            return (
             <Reveal key={group.audience} delay={0.04 * i}>
-              <GlassCard className="h-full">
+              <GlassCard className={`h-full ${tones[i % tones.length]}`}>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
                   {group.audience}
                 </p>
@@ -30,7 +37,8 @@ export function StakeholderValue() {
                 </p>
               </GlassCard>
             </Reveal>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
