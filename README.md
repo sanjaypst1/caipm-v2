@@ -143,7 +143,7 @@ Any static host works (Netlify, Cloudflare Pages, Azure Static Web Apps, S3 + Cl
 
 ## Design notes
 
-- Dark ink canvas, champagne + teal mist accents
+- Light cool canvas, champagne + teal mist accents
 - Glass panels for executive readability
 - Subtle R3F learning-ecosystem orb in the hero
 - GSAP scroll reveals on journey and section entries

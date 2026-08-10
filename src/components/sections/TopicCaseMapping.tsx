@@ -38,7 +38,7 @@ export function TopicCaseMapping() {
                 "rounded-xl border px-4 py-2 text-sm transition",
                 filter === f
                   ? "border-champagne/40 bg-champagne/10 text-ivory"
-                  : "border-white/10 text-mist hover:text-ivory",
+                  : "border-line text-mist hover:text-ivory",
               )}
             >
               {f === "ALL" ? "All topics" : f}

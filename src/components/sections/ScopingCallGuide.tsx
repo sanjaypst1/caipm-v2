@@ -32,7 +32,7 @@ export function ScopingCallGuide() {
                 "rounded-xl border px-4 py-3 text-left transition",
                 active === item.id
                   ? "border-champagne/40 bg-champagne/10"
-                  : "border-white/10 bg-white/[0.02] hover:border-white/20",
+                  : "border-line bg-white/70 hover:border-line",
               )}
             >
               <p className="text-sm font-medium text-ivory">{item.title}</p>
@@ -54,7 +54,7 @@ export function ScopingCallGuide() {
             </div>
 
             <div className="mt-8 grid gap-6 lg:grid-cols-2">
-              <div className="rounded-xl border border-white/10 bg-ink/40 p-5">
+              <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
                   Questions for Sales
                 </p>
@@ -67,7 +67,7 @@ export function ScopingCallGuide() {
                   ))}
                 </ul>
               </div>
-              <div className="rounded-xl border border-white/10 bg-ink/40 p-5">
+              <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
                   Questions for SMEs
                 </p>

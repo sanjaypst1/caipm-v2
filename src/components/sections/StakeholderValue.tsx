@@ -25,7 +25,7 @@ export function StakeholderValue() {
                 <p className="mt-4 text-sm leading-relaxed text-mist">
                   {group.value}
                 </p>
-                <p className="mt-5 rounded-lg border border-white/10 bg-ink/40 px-3 py-2 text-xs leading-relaxed text-teal-mist">
+                <p className="mt-5 rounded-lg border border-line bg-white/75 px-3 py-2 text-xs leading-relaxed text-teal-mist">
                   Proof point: {group.proof}
                 </p>
               </GlassCard>
@@ -74,7 +74,7 @@ export function FinalScopingOutput() {
         <Reveal className="mt-10">
           <GlassCard
             hover={false}
-            className="bg-gradient-to-br from-champagne/10 via-white/[0.03] to-teal-mist/10"
+            className="bg-gradient-to-br from-champagne/10 via-white/70 to-teal-mist/10"
           >
             <p className="font-display text-2xl text-ivory md:text-3xl">
               Close the call by confirming owners, timelines, and the first SME

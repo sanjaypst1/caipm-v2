@@ -34,7 +34,7 @@ export function WalkthroughNarrative() {
                     "min-w-[220px] rounded-xl border px-4 py-3 text-left transition lg:min-w-0",
                     active === item.id
                       ? "border-champagne/40 bg-champagne/10 text-ivory"
-                      : "border-white/10 bg-white/[0.02] text-mist hover:border-white/20 hover:text-ivory",
+                      : "border-line bg-white/70 text-mist hover:border-line hover:text-ivory",
                   )}
                 >
                   <span className="text-[11px] uppercase tracking-[0.16em] text-teal-mist">
@@ -57,7 +57,7 @@ export function WalkthroughNarrative() {
                 “{block.say}”
               </p>
 
-              <div className="mt-8 rounded-xl border border-white/10 bg-ink/50 p-4">
+              <div className="mt-8 rounded-xl border border-line bg-white/85 p-4">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
                   Why it matters
                 </p>
@@ -101,7 +101,7 @@ export function WalkthroughNarrative() {
                   {block.clientExamples.map((ex) => (
                     <span
                       key={ex}
-                      className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs text-mist"
+                      className="rounded-lg border border-line bg-white/75 px-3 py-1.5 text-xs text-mist"
                     >
                       {ex}
                     </span>

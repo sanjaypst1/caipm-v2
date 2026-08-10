@@ -67,7 +67,7 @@ export function CaseStudyApproach() {
                     "rounded-xl border px-4 py-2 text-sm transition",
                     demoIdx === i
                       ? "border-champagne/40 bg-champagne/10 text-ivory"
-                      : "border-white/10 text-mist hover:text-ivory",
+                      : "border-line text-mist hover:text-ivory",
                   )}
                 >
                   <span className="mr-2 text-[10px] uppercase tracking-[0.14em] text-teal-mist">
@@ -88,7 +88,7 @@ export function CaseStudyApproach() {
                     "rounded-lg px-3 py-1.5 text-xs transition",
                     industry === v.industry
                       ? "bg-teal-mist/20 text-ivory"
-                      : "bg-white/5 text-mist hover:text-ivory",
+                      : "bg-black/[0.04] text-mist hover:text-ivory",
                   )}
                 >
                   {v.industry}
@@ -97,7 +97,7 @@ export function CaseStudyApproach() {
             </div>
 
             <div className="mt-8 grid gap-6 lg:grid-cols-2">
-              <div className="rounded-xl border border-white/10 bg-ink/40 p-5">
+              <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
                   Industry scenario
                 </p>
@@ -105,7 +105,7 @@ export function CaseStudyApproach() {
                   {variant.scenario}
                 </p>
               </div>
-              <div className="rounded-xl border border-white/10 bg-ink/40 p-5">
+              <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
                   Learner activity
                 </p>

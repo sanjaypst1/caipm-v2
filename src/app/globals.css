@@ -1,13 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #070a0e;
-  --ink-elevated: #0e141b;
-  --ivory: #eef2ee;
-  --mist: #9aa39c;
-  --champagne: #c9a86a;
-  --champagne-soft: #d9bf88;
-  --teal-mist: #6ba3a0;
+  --ink: #f3f6f8;
+  --ink-elevated: #ffffff;
+  --ink-deep: #142029;
+  --ivory: #142029;
+  --mist: #5a6a73;
+  --champagne: #9a7a3d;
+  --champagne-soft: #b08f4c;
+  --teal-mist: #2f6f6c;
+  --line: rgba(20, 32, 41, 0.1);
+  --surface: rgba(255, 255, 255, 0.78);
+  --surface-strong: rgba(255, 255, 255, 0.92);
   --background: var(--ink);
   --foreground: var(--ivory);
 }
@@ -17,11 +21,15 @@
   --color-foreground: var(--foreground);
   --color-ink: var(--ink);
   --color-ink-elevated: var(--ink-elevated);
+  --color-ink-deep: var(--ink-deep);
   --color-ivory: var(--ivory);
   --color-mist: var(--mist);
   --color-champagne: var(--champagne);
   --color-champagne-soft: var(--champagne-soft);
   --color-teal-mist: var(--teal-mist);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
 }
@@ -32,9 +40,9 @@ html {
 
 body {
   background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(107, 163, 160, 0.14), transparent 55%),
-    radial-gradient(900px 500px at 90% 0%, rgba(201, 168, 106, 0.1), transparent 50%),
-    linear-gradient(180deg, #070a0e 0%, #0a1016 45%, #070a0e 100%);
+    radial-gradient(1100px 560px at 8% -8%, rgba(47, 111, 108, 0.14), transparent 55%),
+    radial-gradient(900px 480px at 92% 0%, rgba(154, 122, 61, 0.12), transparent 52%),
+    linear-gradient(180deg, #f7fafb 0%, #eef3f5 42%, #f5f8f9 100%);
   color: var(--foreground);
   font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   min-height: 100%;
@@ -46,15 +54,14 @@ body {
 }
 
 ::selection {
-  background: rgba(201, 168, 106, 0.35);
-  color: var(--ivory);
+  background: rgba(154, 122, 61, 0.28);
+  color: var(--ink-deep);
 }
 
-/* Subtle grid atmosphere without crowding content */
 .site-grid {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+    linear-gradient(rgba(20, 32, 41, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 32, 41, 0.035) 1px, transparent 1px);
   background-size: 72px 72px;
-  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse at center, black 28%, transparent 78%);
 }

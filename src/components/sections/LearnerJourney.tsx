@@ -72,7 +72,7 @@ export function LearnerJourney() {
         </Reveal>
 
         <div ref={trackRef} className="relative mt-14">
-          <div className="pointer-events-none absolute left-0 right-0 top-8 hidden h-px origin-left bg-white/10 md:block">
+          <div className="pointer-events-none absolute left-0 right-0 top-8 hidden h-px origin-left bg-black/10 md:block">
             <div
               data-journey-line
               className="h-full origin-left bg-gradient-to-r from-teal-mist via-champagne to-teal-mist"
@@ -84,7 +84,7 @@ export function LearnerJourney() {
               <article
                 key={stage.id}
                 data-journey-card
-                className="rounded-2xl border border-white/10 bg-white/[0.035] p-5 backdrop-blur-md"
+                className="rounded-2xl border border-line bg-white/80 p-5 backdrop-blur-md"
               >
                 <div className="flex items-center gap-3">
                   <span className="flex h-8 w-8 items-center justify-center rounded-full border border-champagne/40 bg-champagne/10 text-xs font-semibold text-champagne">
@@ -95,7 +95,7 @@ export function LearnerJourney() {
                 <p className="mt-4 text-sm leading-relaxed text-mist">
                   {stage.summary}
                 </p>
-                <p className="mt-4 rounded-lg border border-white/10 bg-ink/40 px-3 py-2 text-xs text-teal-mist">
+                <p className="mt-4 rounded-lg border border-line bg-white/75 px-3 py-2 text-xs text-teal-mist">
                   Artefact: {stage.artefact}
                 </p>
               </article>

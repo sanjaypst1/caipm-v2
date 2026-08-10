@@ -30,7 +30,7 @@ export function ProposalSnapshot() {
                       {program.name}
                     </h3>
                   </div>
-                  <div className="rounded-xl border border-white/10 bg-white/[0.03] px-3 py-2 text-right text-xs text-mist">
+                  <div className="rounded-xl border border-line bg-white/75 px-3 py-2 text-right text-xs text-mist">
                     <p>{program.modules} modules</p>
                     <p>{program.workshops} workshops</p>
                     <p>{program.caseStudies} case studies</p>
@@ -105,7 +105,7 @@ export function ProposalSnapshot() {
                   {p.delivery.formatOptions.map((f) => (
                     <li
                       key={f}
-                      className="rounded-lg border border-white/10 bg-ink/40 px-3 py-2 text-sm text-mist"
+                      className="rounded-lg border border-line bg-white/75 px-3 py-2 text-sm text-mist"
                     >
                       {f}
                     </li>

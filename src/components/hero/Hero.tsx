@@ -17,7 +17,7 @@ export function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden pt-24"
     >
       <HeroScene />
-      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(120deg,rgba(107,163,160,0.08),transparent_40%,rgba(201,168,106,0.07))]" />
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(120deg,rgba(47,111,108,0.1),transparent_40%,rgba(154,122,61,0.09))]" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-24 pt-10">
         <motion.p
@@ -70,7 +70,7 @@ export function Hero() {
           {heroContent.highlights.map((item) => (
             <li
               key={item}
-              className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-mist"
+              className="rounded-xl border border-line bg-white/75 px-4 py-3 text-sm text-mist shadow-sm"
             >
               {item}
             </li>

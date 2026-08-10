@@ -33,7 +33,7 @@ export function IndustryAdaptation() {
                 "rounded-xl border px-4 py-2 text-sm transition",
                 active === item.id
                   ? "border-champagne/40 bg-champagne/10 text-ivory"
-                  : "border-white/10 text-mist hover:border-white/25 hover:text-ivory",
+                  : "border-line text-mist hover:border-line hover:text-ivory",
               )}
             >
               {item.name}
@@ -65,7 +65,7 @@ export function IndustryAdaptation() {
                     {industry.businessContext}
                   </p>
                 </div>
-                <div className="rounded-xl border border-white/10 bg-ink/45 p-5">
+                <div className="rounded-xl border border-line bg-white/80 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
                     Sample case study idea
                   </p>
@@ -76,7 +76,7 @@ export function IndustryAdaptation() {
               </div>
 
               <div className="mt-6 grid gap-4 md:grid-cols-2">
-                <div className="rounded-xl border border-white/10 bg-white/[0.02] p-5">
+                <div className="rounded-xl border border-line bg-white/70 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
                     CPM angle
                   </p>
@@ -84,7 +84,7 @@ export function IndustryAdaptation() {
                     {industry.cpmAngle}
                   </p>
                 </div>
-                <div className="rounded-xl border border-white/10 bg-white/[0.02] p-5">
+                <div className="rounded-xl border border-line bg-white/70 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
                     CAIPM angle
                   </p>
@@ -102,7 +102,7 @@ export function IndustryAdaptation() {
                   {industry.smeInputNeeded.map((item) => (
                     <li
                       key={item}
-                      className="rounded-lg border border-white/10 px-3 py-2 text-sm text-mist"
+                      className="rounded-lg border border-line px-3 py-2 text-sm text-mist"
                     >
                       {item}
                     </li>
