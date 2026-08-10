@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #070a0e;
+  --ink-elevated: #0e141b;
+  --ivory: #eef2ee;
+  --mist: #9aa39c;
+  --champagne: #c9a86a;
+  --champagne-soft: #d9bf88;
+  --teal-mist: #6ba3a0;
+  --background: var(--ink);
+  --foreground: var(--ivory);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ink: var(--ink);
+  --color-ink-elevated: var(--ink-elevated);
+  --color-ivory: var(--ivory);
+  --color-mist: var(--mist);
+  --color-champagne: var(--champagne);
+  --color-champagne-soft: var(--champagne-soft);
+  --color-teal-mist: var(--teal-mist);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(107, 163, 160, 0.14), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(201, 168, 106, 0.1), transparent 50%),
+    linear-gradient(180deg, #070a0e 0%, #0a1016 45%, #070a0e 100%);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display), ui-serif, Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: rgba(201, 168, 106, 0.35);
+  color: var(--ivory);
+}
+
+/* Subtle grid atmosphere without crowding content */
+.site-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
