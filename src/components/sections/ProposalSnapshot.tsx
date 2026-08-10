@@ -11,7 +11,7 @@ export function ProposalSnapshot() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="01 · Proposal Snapshot"
+            eyebrow="Overview"
             title={p.title}
             subtitle={p.subtitle}
           />
@@ -21,32 +21,27 @@ export function ProposalSnapshot() {
           {p.programs.map((program, i) => (
             <Reveal key={program.code} delay={0.08 * i}>
               <GlassCard className="h-full">
-                <div className="flex items-start justify-between gap-4">
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
-                      {program.code}
-                    </p>
-                    <h3 className="mt-2 font-display text-2xl text-ivory">
-                      {program.name}
-                    </h3>
-                  </div>
-                  <div className="rounded-xl border border-line bg-white/75 px-3 py-2 text-right text-xs text-mist">
-                    <p>{program.modules} modules</p>
-                    <p>{program.workshops} workshops</p>
-                    <p>{program.caseStudies} case studies</p>
-                  </div>
-                </div>
-                <p className="mt-5 text-sm leading-relaxed text-mist">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
+                  {program.code}
+                </p>
+                <h3 className="mt-2 font-display text-2xl text-ivory">
+                  {program.name}
+                </h3>
+                <p className="mt-4 text-sm leading-relaxed text-mist">
                   {program.focus}
+                </p>
+                <p className="mt-5 text-xs text-mist">
+                  {program.modules} modules · {program.workshops} workshops ·{" "}
+                  {program.caseStudies} case studies
                 </p>
               </GlassCard>
             </Reveal>
           ))}
         </div>
 
-        <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {p.themes.map((theme, i) => (
-            <Reveal key={theme.title} delay={0.05 * i}>
+            <Reveal key={theme.title} delay={0.04 * i}>
               <GlassCard className="h-full">
                 <h4 className="font-display text-lg text-ivory">{theme.title}</h4>
                 <p className="mt-3 text-sm leading-relaxed text-mist">
@@ -57,35 +52,28 @@ export function ProposalSnapshot() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-6 lg:grid-cols-3">
-          <Reveal>
-            <GlassCard className="h-full lg:col-span-1">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mist">
-                Target audience
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-mist">{p.audience}</p>
-            </GlassCard>
-          </Reveal>
-          <Reveal delay={0.08}>
-            <GlassCard className="h-full lg:col-span-2">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mist">
-                Business problem
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
-                {p.businessProblem}
-              </p>
-            </GlassCard>
-          </Reveal>
-        </div>
-
         <Reveal className="mt-8">
-          <GlassCard>
-            <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr]">
+          <GlassCard hover={false}>
+            <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mist">
+                  Who it is for
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
+                  {p.audience}
+                </p>
+                <p className="mt-5 text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
+                  The problem we solve
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
+                  {p.businessProblem}
+                </p>
+              </div>
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
-                  Expected learner outcomes
+                  Outcomes
                 </p>
-                <ul className="mt-4 space-y-3">
+                <ul className="mt-3 space-y-2">
                   {p.outcomes.map((o) => (
                     <li key={o} className="flex gap-3 text-sm text-mist">
                       <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-champagne" />
@@ -94,28 +82,29 @@ export function ProposalSnapshot() {
                   ))}
                 </ul>
               </div>
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
-                  Delivery style
-                </p>
-                <p className="mt-4 text-sm leading-relaxed text-mist">
-                  {p.delivery.style}
-                </p>
-                <ul className="mt-4 space-y-2">
-                  {p.delivery.formatOptions.map((f) => (
-                    <li
-                      key={f}
-                      className="rounded-lg border border-line bg-white/75 px-3 py-2 text-sm text-mist"
-                    >
-                      {f}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-4 text-xs leading-relaxed text-mist/80">
-                  {p.delivery.note}
-                </p>
-              </div>
             </div>
+          </GlassCard>
+        </Reveal>
+
+        <Reveal className="mt-8">
+          <GlassCard
+            hover={false}
+            className="bg-gradient-to-br from-champagne/10 via-white/70 to-teal-mist/10"
+          >
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-mist">
+              {p.pspoBridge.title}
+            </p>
+            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-mist md:text-base">
+              {p.pspoBridge.text}
+            </p>
+            <a
+              href={p.pspoBridge.linkHref}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-5 inline-flex text-sm font-semibold text-champagne hover:text-champagne-soft"
+            >
+              {p.pspoBridge.linkLabel} →
+            </a>
           </GlassCard>
         </Reveal>
       </div>

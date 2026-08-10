@@ -22,7 +22,7 @@ export function CaseStudyApproach() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="03 · Case-Study Method"
+            eyebrow="Case studies"
             title={caseStudyApproach.title}
             subtitle={caseStudyApproach.subtitle}
           />
@@ -34,7 +34,7 @@ export function CaseStudyApproach() {
           </p>
         </Reveal>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
           {caseStudyApproach.methodSteps.map((step, i) => (
             <Reveal key={step.title} delay={0.05 * i}>
               <GlassCard className="h-full">
@@ -99,7 +99,7 @@ export function CaseStudyApproach() {
             <div className="mt-8 grid gap-6 lg:grid-cols-2">
               <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
-                  Industry scenario
+                  Scenario
                 </p>
                 <p className="mt-3 text-base leading-relaxed text-ivory">
                   {variant.scenario}
@@ -107,7 +107,7 @@ export function CaseStudyApproach() {
               </div>
               <div className="rounded-xl border border-line bg-white/75 p-5">
                 <p className="text-xs font-semibold uppercase tracking-[0.16em] text-teal-mist">
-                  Learner activity
+                  Learners do
                 </p>
                 <p className="mt-3 text-base leading-relaxed text-mist">
                   {variant.learnerTask}

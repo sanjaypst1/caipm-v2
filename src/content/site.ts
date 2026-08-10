@@ -1,55 +1,54 @@
 export const siteMeta = {
-  title: "AIPMM Case-Study Learning Walkthrough",
+  title: "AIPMM Case-Study Learning",
   description:
-    "A scoping-call walkthrough for AIPMM Certified Product Manager (CPM) and Certified AI Project Manager (CAIPM) learning programmes—built around industry-specific case studies.",
-  tagline: "Certification-ready. Business-grounded. Industry-adaptable.",
+    "Case-study learning for AIPMM Certified Product Manager (CPM) and Certified AI Project Manager (CAIPM)—strengthened with Professional Scrum Product Owner practices.",
+  tagline: "Learn by deciding. Certify with confidence.",
 };
 
 export const navSections = [
-  { id: "snapshot", label: "Snapshot" },
-  { id: "talk-track", label: "Talk Track" },
+  { id: "snapshot", label: "Overview" },
+  { id: "approach", label: "Approach" },
+  { id: "topics", label: "Topics" },
   { id: "case-studies", label: "Case Studies" },
   { id: "industries", label: "Industries" },
-  { id: "scoping", label: "Scoping Guide" },
-  { id: "topic-map", label: "Topic Map" },
-  { id: "journey", label: "Learner Journey" },
-  { id: "value", label: "Stakeholder Value" },
-  { id: "output", label: "Call Output" },
+  { id: "journey", label: "Journey" },
+  { id: "value", label: "Value" },
+  { id: "outcomes", label: "Outcomes" },
 ] as const;
 
 export const heroContent = {
-  eyebrow: "Scoping Call Walkthrough",
-  headline: "Case-study learning for AIPMM CPM & CAIPM",
+  eyebrow: "Case-study learning programmes",
+  headline: "Product & AI leadership that feels like real work",
   positioning:
-    "A consulting-grade learning solution that turns Product Management and AI Project Management certification content into realistic, industry-specific business scenarios—so learners practise decisions they will face at work.",
-  primaryCta: { label: "Start Walkthrough", href: "#snapshot" },
-  secondaryCta: { label: "View Scoping Questions", href: "#scoping" },
+    "AIPMM CPM and CAIPM—taught through industry scenarios, and sharpened with Professional Scrum Product Owner practices for value, backlog, and evidence-based decisions.",
+  primaryCta: { label: "Explore the programmes", href: "#snapshot" },
+  secondaryCta: { label: "See the topics", href: "#topics" },
   highlights: [
-    "Dual certification tracks: CPM + CAIPM",
-    "Industry-adaptable case studies",
-    "Built for Sales + SME scoping conversations",
+    "CPM + CAIPM dual tracks",
+    "Industry case studies",
+    "PSPO value & empiricism",
   ],
 };
 
 export const proposalSnapshot = {
-  title: "Proposal Snapshot",
+  title: "Two certifications. One practical way to learn.",
   subtitle:
-    "What we are proposing—and what stakeholders need to understand in the first five minutes.",
+    "Build product and AI delivery judgement through cases—not slides alone.",
   programs: [
     {
       code: "CPM",
-      name: "AIPMM Certified Product Manager",
+      name: "Certified Product Manager",
       focus:
-        "End-to-end product management capability—from strategy and discovery through roadmap, GTM, launch, and performance leadership.",
+        "Strategy, discovery, roadmap, launch, and product leadership—plus Product Owner craft for value and backlog clarity.",
       modules: 12,
       workshops: 10,
       caseStudies: 6,
     },
     {
       code: "CAIPM",
-      name: "AIPMM Certified AI Project Manager",
+      name: "Certified AI Project Manager",
       focus:
-        "AI project delivery across strategy, data, model lifecycle, risk, responsible AI, MLOps, and value realisation.",
+        "AI strategy, data, risk, responsible AI, and value realisation—plus empiricism when AI products must prove outcomes.",
       modules: 12,
       workshops: 9,
       caseStudies: 5,
@@ -57,42 +56,47 @@ export const proposalSnapshot = {
   ],
   themes: [
     {
-      title: "Business-aligned capability",
-      text: "Both programmes connect frameworks to commercial outcomes—not theory for its own sake.",
+      title: "Case-first learning",
+      text: "Every key idea is practised inside a realistic business scenario.",
     },
     {
-      title: "Case-study immersion",
-      text: "Learners apply concepts inside realistic industry scenarios, then defend decisions with stakeholders.",
+      title: "Value over output",
+      text: "PSPO-aligned focus on vision, backlog, and measurable value.",
     },
     {
-      title: "Certification readiness",
-      text: "Workshops and scenario practice reinforce exam domains while building workplace-ready judgement.",
+      title: "Industry ready",
+      text: "Same core skills—framed for banking, healthcare, retail, and more.",
     },
     {
-      title: "Industry adaptability",
-      text: "Core curricula stay consistent; case context, language, and constraints flex by sector.",
+      title: "Certification ready",
+      text: "Exam preparation sits beside workplace-ready decision practice.",
     },
   ],
   audience:
-    "Aspiring and practising Product Managers, AI / digital project leaders, delivery managers moving into AI initiatives, and cross-functional leads who must partner with product and data teams.",
+    "Product managers, AI and digital delivery leaders, and cross-functional partners who own outcomes.",
   businessProblem:
-    "Enterprises need certified, confident practitioners who can translate Product and AI Project frameworks into decisions under real constraints—regulation, stakeholders, data quality, time-to-value, and organisational politics.",
+    "Teams need people who can choose what creates value—under real constraints—not only recite frameworks.",
   outcomes: [
-    "Apply CPM / CAIPM concepts to live-like business problems",
-    "Facilitate structured discovery, planning, and prioritisation conversations",
-    "Assess risk, ethics, and governance implications early",
-    "Communicate value, trade-offs, and roadmap choices to executives",
-    "Leave with artefacts they can reuse: charters, business cases, roadmaps, risk registers",
+    "Decide with clearer product and AI trade-offs",
+    "Manage vision, backlog, and stakeholders for value",
+    "Use evidence to guide product and AI choices",
+    "Leave with artefacts you can reuse at work",
   ],
   delivery: {
-    style:
-      "Facilitated, workshop-led learning with case immersion, peer critique, and certification exam preparation.",
+    style: "Facilitated workshops, case immersion, and certification prep.",
     formatOptions: [
-      "Intensive cohort (multi-day / modular blocks)",
-      "Blended: self-study + live case clinics",
-      "Enterprise cohort with industry-custom case packs",
+      "Intensive cohort blocks",
+      "Blended learning + live clinics",
+      "Enterprise industry case packs",
     ],
-    note: "Exact duration and cadence are confirmed during scoping based on audience seniority, cohort size, and whether one or both certifications are in scope.",
+    note: "Format flexes to cohort size, seniority, and whether one or both certifications are included.",
+  },
+  pspoBridge: {
+    title: "Strengthened with Scrum.org Product Owner practice",
+    text: "We weave Professional Scrum Product Owner ideas into both tracks—vision, value maximisation, backlog management, stakeholder collaboration, forecasting, Evidence-Based Management, and AI-assisted discovery from PSPO-AI Essentials.",
+    linkLabel: "Professional Scrum Product Owner certifications",
+    linkHref:
+      "https://www.scrum.org/professional-scrum-product-owner-certifications",
   },
 };
 

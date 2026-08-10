@@ -65,7 +65,7 @@ export function LearnerJourney() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="07 · Learner Journey"
+            eyebrow="Journey"
             title={learnerJourney.title}
             subtitle={learnerJourney.subtitle}
           />

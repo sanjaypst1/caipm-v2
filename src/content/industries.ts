@@ -13,7 +13,7 @@ export type IndustryProfile = {
   learnerChallenge: string;
   businessContext: string;
   sampleCaseIdea: string;
-  smeInputNeeded: string[];
+  expertInputNeeded: string[];
   cpmAngle: string;
   caipmAngle: string;
 };
@@ -23,146 +23,121 @@ export const industries: IndustryProfile[] = [
     id: "insurance",
     name: "Insurance",
     shortLabel: "Insurance",
-    learnerChallenge:
-      "Balancing product innovation with underwriting discipline, claims experience, and regulatory scrutiny.",
-    businessContext:
-      "Digital policy journeys, embedded insurance, and AI-assisted claims create pressure to modernise without eroding trust or risk controls.",
+    learnerChallenge: "Innovate without weakening risk or trust.",
+    businessContext: "Digital products and AI claims tools meet heavy controls.",
     sampleCaseIdea:
-      "Launch a mid-market digital SME policy product while piloting an AI claims triage model—learners own both product decisions and AI project governance.",
-    smeInputNeeded: [
-      "Typical product approval gates",
-      "Claims data realities and model risk concerns",
-      "Customer complaint / conduct risk hotspots",
+      "Launch a digital mid-market policy offer while piloting AI claims triage.",
+    expertInputNeeded: [
+      "Approval gates",
+      "Claims data realities",
+      "Conduct-risk hotspots",
     ],
-    cpmAngle:
-      "Persona work for brokers vs direct customers; roadmap trade-offs between quote UX and underwriting rules; GTM with broker channels.",
-    caipmAngle:
-      "Data readiness for claims documents; bias and fairness in triage; MLOps for model drift after catastrophe events.",
+    cpmAngle: "Personas, roadmap trade-offs, broker vs direct channels.",
+    caipmAngle: "Data readiness, fairness, and monitoring after major events.",
   },
   {
     id: "healthcare",
     name: "Healthcare",
     shortLabel: "Healthcare",
-    learnerChallenge:
-      "Delivering usable clinical and patient products under privacy, safety, and multi-stakeholder constraints.",
-    businessContext:
-      "Providers and payers need digital care pathways and AI decision support without compromising patient safety or compliance.",
+    learnerChallenge: "Ship useful tools under safety and privacy constraints.",
+    businessContext: "Care pathways and AI support must stay clinically safe.",
     sampleCaseIdea:
-      "Prioritise a patient scheduling product roadmap while initiating an AI no-show prediction project with clinical governance oversight.",
-    smeInputNeeded: [
-      "Clinical stakeholder map",
-      "Privacy / consent boundaries",
-      "What 'safe enough' means for pilot vs production",
+      "Improve scheduling products while starting an AI no-show prediction pilot.",
+    expertInputNeeded: [
+      "Clinical stakeholders",
+      "Privacy boundaries",
+      "Safe pilot criteria",
     ],
-    cpmAngle:
-      "Jobs-to-be-done for clinicians vs patients; requirements that include safety and workflow fit; adoption metrics beyond downloads.",
-    caipmAngle:
-      "Human-in-the-loop design; explainability for clinical users; responsible AI and deployment pilots.",
+    cpmAngle: "Jobs-to-be-done for clinicians and patients; adoption metrics.",
+    caipmAngle: "Human-in-the-loop, explainability, responsible rollout.",
   },
   {
     id: "banking",
     name: "Banking",
     shortLabel: "Banking",
-    learnerChallenge:
-      "Shipping customer value quickly inside heavy change, risk, and legacy technology environments.",
-    businessContext:
-      "Retail and commercial banks compete on digital experience while managing credit, fraud, and operational risk.",
+    learnerChallenge: "Move fast inside risk, change, and legacy systems.",
+    businessContext: "Customer experience competes with credit and fraud control.",
     sampleCaseIdea:
-      "Rebuild a SME lending product proposition and run an AI credit decisioning enhancement as a governed change programme.",
-    smeInputNeeded: [
-      "Credit / model risk review path",
-      "Product ownership vs change ownership",
-      "Regulatory change calendar impacts",
+      "Refresh lending propositions and govern an AI credit-assist change.",
+    expertInputNeeded: [
+      "Model-risk path",
+      "Product vs change ownership",
+      "Regulatory timing",
     ],
-    cpmAngle:
-      "Segment SMEs by lending need; pricing and packaging; launch readiness across branches and digital.",
-    caipmAngle:
-      "AI vs traditional IT project differences; model validation; monitoring for performance and fairness drift.",
+    cpmAngle: "Segmentation, packaging, multi-channel launch readiness.",
+    caipmAngle: "Validation, fairness monitoring, and clear success criteria.",
   },
   {
     id: "financial-services",
     name: "Financial Services",
     shortLabel: "FS",
-    learnerChallenge:
-      "Connecting product strategy to platform delivery across wealth, payments, or capital markets contexts.",
-    businessContext:
-      "Firms need coherent product portfolios and AI efficiency plays without fragmenting customer experience or control frameworks.",
+    learnerChallenge: "Connect product strategy to platform delivery.",
+    businessContext: "Advice, payments, and platforms need coherent value stories.",
     sampleCaseIdea:
-      "Define a wealth advice product vision and prioritise an AI document-intelligence project for advisor productivity.",
-    smeInputNeeded: [
-      "Advice suitability constraints",
-      "Advisor workflow friction points",
-      "Success metrics the ExCo already tracks",
+      "Shape a wealth product vision and prioritise AI document intelligence.",
+    expertInputNeeded: [
+      "Suitability rules",
+      "Advisor friction points",
+      "Executive metrics",
     ],
-    cpmAngle:
-      "Portfolio choices; value proposition for advisors and end clients; metrics dashboards.",
-    caipmAngle:
-      "Use-case prioritisation; data governance for client documents; benefits realisation tracking.",
+    cpmAngle: "Portfolio choices, value proposition, health metrics.",
+    caipmAngle: "Use-case prioritisation, data governance, benefits tracking.",
   },
   {
     id: "retail",
     name: "Retail",
     shortLabel: "Retail",
-    learnerChallenge:
-      "Moving fast on omnichannel products while protecting margin, brand, and operational feasibility.",
-    businessContext:
-      "Retailers chase personalisation, fulfilment excellence, and loyalty—often with fragmented data and seasonal pressure.",
+    learnerChallenge: "Speed up omnichannel value without breaking operations.",
+    businessContext: "Loyalty, fulfilment, and personalisation face seasonal pressure.",
     sampleCaseIdea:
-      "Own a loyalty product relaunch and an AI demand-forecasting project for high-velocity categories.",
-    smeInputNeeded: [
-      "Merchandising decision rhythms",
-      "Peak-season constraints",
-      "Channel conflict realities",
+      "Relaunch loyalty while running AI demand forecasting for key categories.",
+    expertInputNeeded: [
+      "Merchandising rhythms",
+      "Peak constraints",
+      "Channel conflicts",
     ],
-    cpmAngle:
-      "Competitive analysis; roadmap for loyalty tiers; launch and adoption playbooks.",
-    caipmAngle:
-      "Data quality across stores and e-comm; vendor selection; operationalisation and scaling.",
+    cpmAngle: "Competitive focus, roadmap, launch and adoption playbooks.",
+    caipmAngle: "Data quality, vendor choices, and scale plans.",
   },
   {
     id: "public-sector",
     name: "Public Sector",
     shortLabel: "Public",
-    learnerChallenge:
-      "Delivering citizen outcomes with transparency, equity, procurement, and multi-agency complexity.",
-    businessContext:
-      "Agencies modernise services and explore AI for case handling while remaining accountable to policy and public trust.",
+    learnerChallenge: "Deliver outcomes with transparency and equity.",
+    businessContext: "Citizen services and AI case handling must stay accountable.",
     sampleCaseIdea:
-      "Design a citizen service product roadmap and govern an AI case-triage initiative with explainability and appeal pathways.",
-    smeInputNeeded: [
-      "Procurement and assurance checkpoints",
-      "Equity and accessibility requirements",
-      "What ministers / executives expect in reporting",
+      "Design a citizen-service roadmap and govern AI case-triage with appeal paths.",
+    expertInputNeeded: [
+      "Assurance checkpoints",
+      "Equity requirements",
+      "Reporting expectations",
     ],
-    cpmAngle:
-      "Outcome-based product vision; stakeholder negotiation; service design requirements.",
-    caipmAngle:
-      "Ethical initiation; governance frameworks; monitoring, accountability, and knowledge transfer.",
+    cpmAngle: "Outcome vision, stakeholder negotiation, service requirements.",
+    caipmAngle: "Ethics, governance, monitoring, and knowledge transfer.",
   },
 ];
 
 export const caseStudyApproach = {
-  title: "Case-Study-Driven Learning Approach",
-  subtitle:
-    "One topic. Multiple industry worlds. Same rigorous decision craft.",
+  title: "Learn through cases, not theory alone",
+  subtitle: "One concept. Many industry worlds. Clear decisions.",
   principle:
-    "We teach the AIPMM concept once, then force transfer through sector-specific constraints, stakeholders, and success measures.",
+    "We teach the idea once—then practise it under sector-specific pressure.",
   methodSteps: [
     {
-      title: "Anchor the concept",
-      text: "Introduce the CPM or CAIPM framework with crisp definitions and decision criteria.",
+      title: "Anchor",
+      text: "Get the concept and decision criteria in plain language.",
     },
     {
-      title: "Enter the case world",
-      text: "Learners receive an industry brief: market pressure, data, stakeholders, and non-negotiables.",
+      title: "Enter the case",
+      text: "Receive the industry brief, constraints, and stakeholders.",
     },
     {
-      title: "Make the call",
-      text: "Teams produce artefacts—PRD slices, roadmaps, AI charters, risk registers—and defend trade-offs.",
+      title: "Decide",
+      text: "Produce an artefact and defend the trade-offs.",
     },
     {
-      title: "Debrief for transfer",
-      text: "Facilitator extracts principles that travel across industries and traps that do not.",
+      title: "Transfer",
+      text: "Extract what travels across industries—and what does not.",
     },
   ],
 };
@@ -179,69 +154,54 @@ export type TopicDemo = {
 
 export const topicDemos: TopicDemo[] = [
   {
-    topic: "Business case & investment decision",
+    topic: "Value & investment choice",
     program: "CPM",
     variants: [
       {
         industry: "Insurance",
-        scenario:
-          "Fund a digital SME package product vs improve legacy renewal journeys.",
-        learnerTask:
-          "Build a business case with ROI logic, risk, and staged investment recommendation.",
+        scenario: "Fund a new digital offer vs improve renewals.",
+        learnerTask: "Recommend a staged investment with kill criteria.",
       },
       {
         industry: "Healthcare",
-        scenario:
-          "Invest in patient app features vs clinician workflow tooling.",
-        learnerTask:
-          "Compare value hypotheses, cost-benefit, and adoption risk for clinical users.",
+        scenario: "Patient app features vs clinician workflow tools.",
+        learnerTask: "Compare value hypotheses and adoption risk.",
       },
       {
         industry: "Banking",
-        scenario:
-          "Prioritise SME lending UX over a new credit-card acquisition play.",
-        learnerTask:
-          "Present an investment committee narrative with NPV-style reasoning and kill criteria.",
+        scenario: "Lending UX vs a new acquisition play.",
+        learnerTask: "Present a clear options narrative to leadership.",
       },
       {
         industry: "Retail",
-        scenario:
-          "Choose between loyalty relaunch and marketplace expansion.",
-        learnerTask:
-          "Quantify opportunity (TAM/SAM/SOM style) and recommend a sequenced bet.",
+        scenario: "Loyalty relaunch vs marketplace expansion.",
+        learnerTask: "Sequence the bets and define evidence of progress.",
       },
     ],
   },
   {
-    topic: "AI use-case prioritisation & readiness",
+    topic: "AI use-case prioritisation",
     program: "CAIPM",
     variants: [
       {
         industry: "Insurance",
-        scenario: "Claims triage vs fraud detection vs customer chatbot.",
-        learnerTask:
-          "Score use cases on value, data readiness, risk, and change complexity.",
+        scenario: "Claims triage vs fraud vs service chatbot.",
+        learnerTask: "Score value, data readiness, and risk.",
       },
       {
         industry: "Healthcare",
-        scenario:
-          "No-show prediction vs documentation summarisation vs triage assist.",
-        learnerTask:
-          "Apply responsible AI screens and propose a pilot with human-in-the-loop.",
+        scenario: "No-show prediction vs documentation assist.",
+        learnerTask: "Propose a responsible pilot with human oversight.",
       },
       {
         industry: "Banking",
-        scenario:
-          "Credit decisioning assist vs AML alert reduction vs service deflection.",
-        learnerTask:
-          "Define success criteria, governance, and model risk checkpoints.",
+        scenario: "Credit assist vs AML alert reduction.",
+        learnerTask: "Set success criteria and governance checkpoints.",
       },
       {
         industry: "Retail",
-        scenario:
-          "Demand forecasting vs personalisation vs returns prediction.",
-        learnerTask:
-          "Build an AI roadmap with dependency on data platforms and vendors.",
+        scenario: "Forecasting vs personalisation vs returns prediction.",
+        learnerTask: "Build a short AI roadmap with dependencies.",
       },
     ],
   },

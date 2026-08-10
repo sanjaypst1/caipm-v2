@@ -18,13 +18,13 @@ export function TopicCaseMapping() {
   );
 
   return (
-    <section id="topic-map" className="scroll-mt-28 py-24 md:py-32">
+    <section id="topics" className="scroll-mt-28 py-24 md:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="06 · Topic-to-Case Mapping"
-            title="From AIPMM topics to teachable business scenarios"
-            subtitle="Drawn from the CPM and CAIPM module maps—then translated into case, activity, and SME input."
+            eyebrow="Topics"
+            title="Best of AIPMM and Product Owner practice"
+            subtitle="Core certification topics—plus Scrum.org Product Owner themes for value, backlog, evidence, and AI-assisted discovery."
           />
         </Reveal>
 
@@ -46,50 +46,38 @@ export function TopicCaseMapping() {
           ))}
         </div>
 
-        <div className="mt-8 grid gap-4">
+        <div className="mt-8 grid gap-4 md:grid-cols-2">
           {rows.map((row, i) => (
-            <Reveal key={row.id} delay={Math.min(i * 0.03, 0.2)}>
-              <GlassCard className="grid gap-4 lg:grid-cols-[160px_1.1fr_1fr_1fr_1fr]">
-                <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-champagne">
+            <Reveal key={row.id} delay={Math.min(i * 0.03, 0.18)}>
+              <GlassCard className="h-full">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-champagne">
                     {row.program}
-                  </p>
-                  <h3 className="mt-2 font-display text-lg leading-snug text-ivory">
-                    {row.topic}
-                  </h3>
+                  </span>
+                  {row.source ? (
+                    <span className="rounded-md border border-line bg-white/80 px-2 py-0.5 text-[10px] uppercase tracking-[0.12em] text-teal-mist">
+                      {row.source === "Both"
+                        ? "AIPMM + PSPO"
+                        : row.source === "PSPO"
+                          ? "PSPO-aligned"
+                          : "AIPMM"}
+                    </span>
+                  ) : null}
                 </div>
-                <div>
-                  <p className="text-[11px] uppercase tracking-[0.14em] text-teal-mist">
-                    Business scenario
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-mist">
-                    {row.businessScenario}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[11px] uppercase tracking-[0.14em] text-teal-mist">
-                    Industry example
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-mist">
-                    {row.industryExample}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[11px] uppercase tracking-[0.14em] text-teal-mist">
-                    Learner activity
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-mist">
-                    {row.learnerActivity}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[11px] uppercase tracking-[0.14em] text-teal-mist">
-                    SME input required
-                  </p>
-                  <p className="mt-2 text-sm leading-relaxed text-mist">
-                    {row.smeInput}
-                  </p>
-                </div>
+                <h3 className="mt-3 font-display text-xl leading-snug text-ivory">
+                  {row.topic}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-mist">
+                  {row.businessScenario}
+                </p>
+                <p className="mt-4 text-sm text-ivory">
+                  <span className="text-teal-mist">Example: </span>
+                  {row.industryExample}
+                </p>
+                <p className="mt-3 text-sm text-mist">
+                  <span className="text-champagne">Do: </span>
+                  {row.learnerActivity}
+                </p>
               </GlassCard>
             </Reveal>
           ))}

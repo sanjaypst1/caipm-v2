@@ -17,9 +17,9 @@ export function IndustryAdaptation() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="04 · Industry Adaptation Layer"
-            title="Same core curriculum. Different business worlds."
-            subtitle="Use these cards live to show how CPM and CAIPM content flexes by sector—and what SME input unlocks realism."
+            eyebrow="Industries"
+            title="Same skills. Different worlds."
+            subtitle="Pick a sector to see how the case story changes."
           />
         </Reveal>
 
@@ -51,28 +51,23 @@ export function IndustryAdaptation() {
             className="mt-8"
           >
             <GlassCard hover={false}>
-              <div className="grid gap-6 lg:grid-cols-2">
-                <div>
-                  <h3 className="font-display text-3xl text-ivory">
-                    {industry.name}
-                  </h3>
-                  <p className="mt-4 text-sm leading-relaxed text-mist md:text-base">
-                    <span className="text-champagne">Typical learner challenge: </span>
-                    {industry.learnerChallenge}
-                  </p>
-                  <p className="mt-4 text-sm leading-relaxed text-mist md:text-base">
-                    <span className="text-teal-mist">Business context: </span>
-                    {industry.businessContext}
-                  </p>
-                </div>
-                <div className="rounded-xl border border-line bg-white/80 p-5">
-                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
-                    Sample case study idea
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-ivory md:text-base">
-                    {industry.sampleCaseIdea}
-                  </p>
-                </div>
+              <h3 className="font-display text-3xl text-ivory">{industry.name}</h3>
+              <p className="mt-4 text-sm leading-relaxed text-mist md:text-base">
+                <span className="text-champagne">Challenge: </span>
+                {industry.learnerChallenge}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
+                <span className="text-teal-mist">Context: </span>
+                {industry.businessContext}
+              </p>
+
+              <div className="mt-6 rounded-xl border border-line bg-white/80 p-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
+                  Sample case
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-ivory md:text-base">
+                  {industry.sampleCaseIdea}
+                </p>
               </div>
 
               <div className="mt-6 grid gap-4 md:grid-cols-2">
@@ -92,22 +87,6 @@ export function IndustryAdaptation() {
                     {industry.caipmAngle}
                   </p>
                 </div>
-              </div>
-
-              <div className="mt-6">
-                <p className="text-xs font-semibold uppercase tracking-[0.16em] text-champagne">
-                  SME input needed
-                </p>
-                <ul className="mt-3 grid gap-2 sm:grid-cols-3">
-                  {industry.smeInputNeeded.map((item) => (
-                    <li
-                      key={item}
-                      className="rounded-lg border border-line px-3 py-2 text-sm text-mist"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
               </div>
             </GlassCard>
           </motion.div>
