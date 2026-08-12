@@ -1,7 +1,7 @@
-export { siteMeta, navSections, heroContent, proposalSnapshot } from "./site";
-export type { ProgramCode } from "./site";
-export { approachBeats } from "./approach";
-export { topicMaps } from "./topicMaps";
-export { industries, caseStudyApproach, topicDemos } from "./industries";
-export { learnerJourney, stakeholderValue, finalOutputs } from "./journey";
-export { programmeMap } from "./programmeMap";
+export { siteMeta, navSections, heroContent, overviewContent, stakeholderValue, deliverables, finalCta } from "./site";
+export { learningObjectives, useCasePriority } from "./objectives";
+export { workshopDays } from "./agenda";
+export { caseEngineSteps, useCases } from "./useCases";
+export { industries } from "./industries";
+export { activities } from "./activities";
+export { talkTrack, scopingGuide, workshopOutputs } from "./scoping";

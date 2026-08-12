@@ -1,29 +1,31 @@
 import { Hero } from "@/components/hero/Hero";
-import { CaseStudyApproach } from "@/components/sections/CaseStudyApproach";
+import { AgendaTimeline } from "@/components/sections/AgendaTimeline";
+import { CaseStudyEngine } from "@/components/sections/CaseStudyEngine";
 import { IndustryAdaptation } from "@/components/sections/IndustryAdaptation";
-import { LearnerJourney } from "@/components/sections/LearnerJourney";
-import { LearningApproach } from "@/components/sections/LearningApproach";
-import { ProgrammeInfographic } from "@/components/sections/ProgrammeInfographic";
-import { ProposalSnapshot } from "@/components/sections/ProposalSnapshot";
+import { LearningObjectives } from "@/components/sections/LearningObjectives";
+import { ScopingCallGuide } from "@/components/sections/ScopingCallGuide";
 import {
-  ProgrammeOutcomes,
+  FinalCta,
+  FinalDeliverables,
   StakeholderValue,
 } from "@/components/sections/StakeholderValue";
-import { TopicCaseMapping } from "@/components/sections/TopicCaseMapping";
+import { WorkshopActivities } from "@/components/sections/WorkshopActivities";
+import { WorkshopOverview } from "@/components/sections/WorkshopOverview";
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <ProposalSnapshot />
-      <ProgrammeInfographic />
-      <LearningApproach />
-      <TopicCaseMapping />
-      <CaseStudyApproach />
+      <WorkshopOverview />
+      <LearningObjectives />
+      <AgendaTimeline />
+      <CaseStudyEngine />
       <IndustryAdaptation />
-      <LearnerJourney />
+      <WorkshopActivities />
+      <ScopingCallGuide />
       <StakeholderValue />
-      <ProgrammeOutcomes />
+      <FinalDeliverables />
+      <FinalCta />
     </>
   );
 }

@@ -13,11 +13,11 @@ export function Button({
   return (
     <a
       className={cn(
-        "inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-champagne",
+        "inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-caipm",
         variant === "primary" &&
-          "bg-gradient-to-r from-cpm to-caipm text-white hover:brightness-105",
+          "bg-gradient-to-r from-cpm to-caipm text-ink-deep hover:brightness-110",
         variant === "secondary" &&
-          "border border-cpm/25 bg-white/90 text-cpm-deep hover:border-caipm/40 hover:bg-mint-wash/60",
+          "border border-line bg-white/5 text-ivory hover:border-caipm/40 hover:bg-white/10",
         variant === "ghost" && "text-mist hover:text-ivory",
         className,
       )}

@@ -41,7 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${outfit.variable} ${fraunces.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col text-ivory">
-        <div className="site-grid pointer-events-none fixed inset-0 -z-20 opacity-40" />
+        <div className="site-grid pointer-events-none fixed inset-0 -z-20 opacity-50" />
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />

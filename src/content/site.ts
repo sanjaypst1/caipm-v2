@@ -1,104 +1,137 @@
 export const siteMeta = {
-  title: "AIPMM Case-Study Learning",
+  title: "CAIPM Agent Workshop",
   description:
-    "Case-study learning for AIPMM Certified Product Manager (CPM) and Certified AI Project Manager (CAIPM)—strengthened with Professional Scrum Product Owner practices.",
-  tagline: "Learn by deciding. Certify with confidence.",
+    "A premium 2-day, case-study-driven CAIPM workshop: build Project BRD, Knowledge, Change Impact, and Executive Deck agents with Copilot Studio and Rovo Studio Agents.",
+  tagline: "Hands-on AI agents for real project delivery.",
 };
 
 export const navSections = [
-  { id: "snapshot", label: "Overview" },
-  { id: "map", label: "Programme Map" },
-  { id: "approach", label: "Approach" },
-  { id: "topics", label: "Topics" },
-  { id: "case-studies", label: "Case Studies" },
+  { id: "overview", label: "Overview" },
+  { id: "objectives", label: "Objectives" },
+  { id: "agenda", label: "Agenda" },
+  { id: "engine", label: "Case Engine" },
   { id: "industries", label: "Industries" },
-  { id: "journey", label: "Journey" },
+  { id: "activities", label: "Activities" },
+  { id: "scoping", label: "Scoping" },
   { id: "value", label: "Value" },
-  { id: "outcomes", label: "Outcomes" },
+  { id: "deliverables", label: "Deliverables" },
 ] as const;
 
 export const heroContent = {
-  eyebrow: "Case-study learning programmes",
-  headline: "Product & AI leadership that feels like real work",
+  brand: "CAIPM Agent Workshop",
+  eyebrow: "Enterprise learning · Consulting-grade enablement",
+  headline: "CAIPM Agent Workshop",
   positioning:
-    "AIPMM CPM and CAIPM—taught through industry scenarios, and sharpened with Professional Scrum Product Owner practices for value, backlog, and evidence-based decisions.",
-  primaryCta: { label: "Explore the programmes", href: "#snapshot" },
-  secondaryCta: { label: "See the programme map", href: "#map" },
-  highlights: [
-    "CPM + CAIPM dual tracks",
-    "Industry case studies",
-    "PSPO value & empiricism",
-  ],
+    "A two-day, hands-on experience that turns your priority AI use cases—BRD creation, project knowledge, change impact, and executive decks—into practical Copilot Studio and Rovo Studio agent capability.",
+  badges: ["2-day workshop", "Case-study-driven", "Industry-adaptable"],
+  primaryCta: { label: "Explore Workshop", href: "#overview" },
+  secondaryCta: { label: "View 2-Day Agenda", href: "#agenda" },
+  tertiaryCta: { label: "See Industry Examples", href: "#industries" },
 };
 
-export const proposalSnapshot = {
-  title: "Two certifications. One practical way to learn.",
+export const overviewContent = {
+  eyebrow: "Workshop overview",
+  title: "From fragmented project work to trusted AI agent patterns",
   subtitle:
-    "Build product and AI delivery judgement through cases—not slides alone.",
-  programs: [
-    {
-      code: "CPM",
-      name: "Certified Product Manager",
-      focus:
-        "Strategy, discovery, roadmap, launch, and product leadership—plus Product Owner craft for value and backlog clarity.",
-      modules: 12,
-      workshops: 10,
-      caseStudies: 6,
-    },
-    {
-      code: "CAIPM",
-      name: "Certified AI Project Manager",
-      focus:
-        "AI strategy, data, risk, responsible AI, and value realisation—plus empiricism when AI products must prove outcomes.",
-      modules: 12,
-      workshops: 9,
-      caseStudies: 5,
-    },
+    "Built directly from the business team’s CAIPM training request: demonstrate four priority use cases practically, with Copilot Studio and Rovo Studio Agents (Jira, Confluence, JSM) where applicable.",
+  whoFor:
+    "Project managers, business analysts, PMO leads, delivery leads, and AI champions who need to design and demonstrate enterprise project agents—not just talk about them.",
+  solves:
+    "Teams struggle to turn meeting sprawl, scattered knowledge, change pressure, and executive reporting into repeatable AI-assisted workflows with clear human governance.",
+  practice: [
+    "Capture and consolidate multi-session requirement transcripts into a structured BRD",
+    "Stand up a project knowledge agent across SharePoint, Teams, notes, and governance docs",
+    "Generate change impact assessments across scope, timeline, resources, and budget",
+    "Produce steering and portfolio decks—and explore template-referenced recreation",
   ],
-  themes: [
-    {
-      title: "Case-first learning",
-      text: "Every key idea is practised inside a realistic business scenario.",
-    },
-    {
-      title: "Value over output",
-      text: "PSPO-aligned focus on vision, backlog, and measurable value.",
-    },
-    {
-      title: "Industry ready",
-      text: "Same core skills—framed for banking, healthcare, retail, and more.",
-    },
-    {
-      title: "Certification ready",
-      text: "Exam preparation sits beside workplace-ready decision practice.",
-    },
-  ],
-  audience:
-    "Product managers, AI and digital delivery leaders, and cross-functional partners who own outcomes.",
-  businessProblem:
-    "Teams need people who can choose what creates value—under real constraints—not only recite frameworks.",
   outcomes: [
-    "Decide with clearer product and AI trade-offs",
-    "Manage vision, backlog, and stakeholders for value",
-    "Use evidence to guide product and AI choices",
-    "Leave with artefacts you can reuse at work",
+    "Working mental models for four production-relevant agent patterns",
+    "Artefacts: BRD draft, knowledge test log, impact assessment, deck draft",
+    "Quality and governance rubrics for AI-assisted project work",
+    "30–60–90 adoption plan tailored to the client’s programme context",
   ],
-  delivery: {
-    style: "Facilitated workshops, case immersion, and certification prep.",
-    formatOptions: [
-      "Intensive cohort blocks",
-      "Blended learning + live clinics",
-      "Enterprise industry case packs",
-    ],
-    note: "Format flexes to cohort size, seniority, and whether one or both certifications are included.",
-  },
-  pspoBridge: {
-    title: "Strengthened with Scrum.org Product Owner practice",
-    text: "We weave Professional Scrum Product Owner ideas into both tracks—vision, value maximisation, backlog management, stakeholder collaboration, forecasting, Evidence-Based Management, and AI-assisted discovery from PSPO-AI Essentials.",
-    linkLabel: "Professional Scrum Product Owner certifications",
-    linkHref:
-      "https://www.scrum.org/professional-scrum-product-owner-certifications",
-  },
+  whyTwoDays:
+    "Day 1 locks the foundation use cases your team called core. Day 2 advances into impact assessment and executive storytelling—with industry simulation, SME coaching, and action planning. One day is enough for demos; two days builds capability.",
 };
 
-export type ProgramCode = "CPM" | "CAIPM" | "BOTH";
+export const stakeholderValue = [
+  {
+    role: "Sales team",
+    value:
+      "A clear, client-ready story: four named use cases, two-day structure, industry packs, and tangible outputs that support scoping and proposal conversations.",
+  },
+  {
+    role: "SMEs",
+    value:
+      "A structured way to inject real templates, corpora, change examples, and compliance constraints without rebuilding the workshop from scratch.",
+  },
+  {
+    role: "Client sponsor",
+    value:
+      "Visible enablement tied to delivery pain—faster BRDs, faster answers, sharper impact views, better steering packs—with governance baked in.",
+  },
+  {
+    role: "Learners",
+    value:
+      "Hands-on labs, peer critique, and artefacts they can take back to a live programme the following week.",
+  },
+  {
+    role: "Facilitators",
+    value:
+      "A repeatable blueprint: demo → lab → debrief → industry lens → coaching, with timing and fallback paths.",
+  },
+  {
+    role: "Business leaders",
+    value:
+      "Confidence that AI agent investment maps to PMO and delivery outcomes, not novelty demos.",
+  },
+];
+
+export const deliverables = [
+  {
+    title: "2-day workshop design",
+    detail: "Full agenda, learning goals, and timing model mapped to the four use cases.",
+  },
+  {
+    title: "Facilitator guide",
+    detail: "Opening scripts, lab instructions, debrief prompts, SME cues, and day-close routines.",
+  },
+  {
+    title: "Participant workbook",
+    detail: "Step-by-step lab sheets, rubrics, reflection prompts, and checklists.",
+  },
+  {
+    title: "Case study packs",
+    detail: "Shared programme narrative plus industry variant cards and sanitised sample data patterns.",
+  },
+  {
+    title: "Group activities & scenarios",
+    detail: "Lifecycle mapping, trap-question knowledge tests, impact debates, and Day 2 simulation.",
+  },
+  {
+    title: "Knowledge checks",
+    detail: "Scenario quizzes reinforcing quality, governance, and when not to automate.",
+  },
+  {
+    title: "Action planning template",
+    detail: "30–60–90 plan and role-based application checklist for sponsors and learners.",
+  },
+  {
+    title: "Optional reinforcement plan",
+    detail: "Post-workshop clinics, office hours, and adoption backlog patterns.",
+  },
+];
+
+export const finalCta = {
+  eyebrow: "Next step",
+  title: "Ready for scoping",
+  subtitle:
+    "Confirm audience and industry context, validate SME inputs, and finalise the workshop blueprint for your client.",
+  steps: [
+    "Confirm audience and industry context",
+    "Validate SME inputs and sample artefacts",
+    "Finalise workshop blueprint and environment plan",
+  ],
+  primary: { label: "Start with overview", href: "#overview" },
+  secondary: { label: "Open scoping guide", href: "#scoping" },
+};

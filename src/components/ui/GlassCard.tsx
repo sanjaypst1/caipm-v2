@@ -10,9 +10,9 @@ export function GlassCard({ children, className, hover = true }: GlassCardProps)
   return (
     <div
       className={cn(
-        "rounded-2xl border border-line bg-surface p-6 shadow-[0_10px_30px_rgba(20,32,41,0.05)] backdrop-blur-md",
+        "rounded-2xl border border-line bg-surface p-6 shadow-[0_20px_50px_rgba(0,0,0,0.35)] backdrop-blur-xl",
         hover &&
-          "transition-[border-color,background-color,box-shadow,transform] duration-300 hover:border-champagne/40 hover:bg-surface-strong hover:shadow-[0_14px_36px_rgba(20,32,41,0.08)]",
+          "transition-[border-color,background-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-caipm/35 hover:bg-surface-strong hover:shadow-[0_24px_60px_rgba(0,0,0,0.45)]",
         className,
       )}
     >
