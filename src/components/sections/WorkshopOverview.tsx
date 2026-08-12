@@ -1,37 +1,42 @@
+"use client";
+
 import { Reveal } from "@/components/animations/Reveal";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { overviewContent, useCasePriority } from "@/content";
+import { useCourse } from "@/context/CourseProvider";
 
 export function WorkshopOverview() {
+  const { course } = useCourse();
+  const overview = course.overview;
+
   return (
     <section id="overview" className="scroll-mt-24 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
-        <Reveal>
+        <Reveal key={`${course.id}-overview-heading`}>
           <SectionHeading
-            eyebrow={overviewContent.eyebrow}
-            title={overviewContent.title}
-            subtitle={overviewContent.subtitle}
+            eyebrow={overview.eyebrow}
+            title={overview.title}
+            subtitle={overview.subtitle}
           />
         </Reveal>
 
-        <Reveal className="mt-10">
+        <Reveal key={`${course.id}-intent`} className="mt-10">
           <GlassCard hover={false}>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-caipm">
               Training intent
             </p>
             <p className="mt-3 max-w-4xl text-sm leading-relaxed text-mist md:text-base">
-              {overviewContent.intent}
+              {overview.intent}
             </p>
-            <p className="mt-4 max-w-4xl text-sm leading-relaxed text-ivory/90">
-              {overviewContent.foundationNote}
+            <p className="mt-4 max-w-4xl text-sm leading-relaxed text-ivory">
+              {overview.foundationNote}
             </p>
           </GlassCard>
         </Reveal>
 
         <div className="mt-5 grid gap-5 lg:grid-cols-2">
-          {overviewContent.daySplit.map((block) => (
-            <Reveal key={block.day}>
+          {overview.daySplit.map((block) => (
+            <Reveal key={`${course.id}-${block.day}`}>
               <GlassCard className="h-full">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
                   {block.day} · {block.title}
@@ -51,13 +56,13 @@ export function WorkshopOverview() {
           ))}
         </div>
 
-        <Reveal className="mt-5">
+        <Reveal key={`${course.id}-platforms`} className="mt-5">
           <GlassCard hover={false}>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cpm-deep">
               Tools & platforms in the curriculum
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
-              {overviewContent.platforms.map((p) => (
+              {overview.platforms.map((p) => (
                 <span
                   key={p}
                   className="rounded-full border border-line bg-white px-3.5 py-1.5 text-xs text-mist"
@@ -66,7 +71,7 @@ export function WorkshopOverview() {
                 </span>
               ))}
             </div>
-            <p className="mt-4 text-sm text-mist">{useCasePriority.note}</p>
+            <p className="mt-4 text-sm text-mist">{course.focusNote}</p>
           </GlassCard>
         </Reveal>
       </div>

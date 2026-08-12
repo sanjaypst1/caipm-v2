@@ -5,15 +5,20 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { workshopDays } from "@/content";
+import { useCourse } from "@/context/CourseProvider";
 import { cn } from "@/lib/cn";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export function AgendaTimeline() {
+  const { course } = useCourse();
   const [activeDay, setActiveDay] = useState<1 | 2>(1);
   const listRef = useRef<HTMLDivElement>(null);
-  const day = workshopDays.find((d) => d.day === activeDay)!;
+  const day = course.days.find((d) => d.day === activeDay)!;
+
+  useLayoutEffect(() => {
+    setActiveDay(1);
+  }, [course.id]);
 
   useLayoutEffect(() => {
     const root = listRef.current;
@@ -40,28 +45,28 @@ export function AgendaTimeline() {
     }, root);
 
     return () => ctx.revert();
-  }, [activeDay]);
+  }, [activeDay, course.id]);
 
   return (
     <section id="agenda" className="scroll-mt-24 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading
-          eyebrow="2-day agenda"
-          title="Day 1 foundation. Day 2 advanced application."
-          subtitle="Structured directly from the business request: core foundation use cases on Day 1; advanced business applications on Day 2."
+          eyebrow={`${course.code} 2-day agenda`}
+          title={`${course.shortName}: Day 1 and Day 2 learning plan`}
+          subtitle={course.overview.foundationNote}
         />
 
         <div className="mt-8 flex flex-wrap gap-3">
-          {workshopDays.map((d) => (
+          {course.days.map((d) => (
             <button
-              key={d.day}
+              key={`${course.id}-${d.day}`}
               type="button"
               onClick={() => setActiveDay(d.day)}
               className={cn(
                 "rounded-xl border px-5 py-3 text-left transition",
                 activeDay === d.day
                   ? "border-caipm/50 bg-caipm/15 text-ivory"
-                  : "border-line bg-white/5 text-mist hover:text-ivory",
+                  : "border-line bg-white/80 text-mist hover:text-ivory",
               )}
             >
               <p className="text-xs font-semibold uppercase tracking-[0.16em]">
@@ -78,7 +83,7 @@ export function AgendaTimeline() {
             {day.learningGoals.map((g) => (
               <li
                 key={g}
-                className="rounded-full border border-line bg-ink-deep/50 px-3 py-1 text-xs text-champagne-soft"
+                className="rounded-full border border-line bg-ink-deep/80 px-3 py-1 text-xs text-champagne"
               >
                 {g}
               </li>
@@ -92,11 +97,11 @@ export function AgendaTimeline() {
         >
           {day.sessions.map((session) => (
             <article
-              key={`${day.day}-${session.time}`}
+              key={`${course.id}-${day.day}-${session.time}`}
               data-session
               className="relative grid gap-4 pl-10 md:grid-cols-[140px_1fr] md:pl-12"
             >
-              <div className="absolute left-0 top-5 h-6 w-6 rounded-full border border-caipm/40 bg-ink-elevated shadow-[0_0_20px_rgba(45,212,191,0.25)] md:left-1 md:h-7 md:w-7" />
+              <div className="absolute left-0 top-5 h-6 w-6 rounded-full border border-caipm/40 bg-ink-elevated shadow-[0_0_20px_rgba(15,143,132,0.2)] md:left-1 md:h-7 md:w-7" />
               <p className="pt-4 text-xs font-semibold uppercase tracking-[0.14em] text-caipm md:pt-5">
                 {session.time}
               </p>
@@ -119,11 +124,11 @@ export function AgendaTimeline() {
 
 function Meta({ label, text }: { label: string; text: string }) {
   return (
-    <div className="rounded-xl border border-line bg-ink-deep/35 px-3.5 py-3">
+    <div className="rounded-xl border border-line bg-ink-deep/70 px-3.5 py-3">
       <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-mist">
         {label}
       </p>
-      <p className="mt-1.5 text-sm leading-relaxed text-ivory/90">{text}</p>
+      <p className="mt-1.5 text-sm leading-relaxed text-ivory">{text}</p>
     </div>
   );
 }

@@ -1,23 +1,27 @@
+"use client";
+
 import { Reveal } from "@/components/animations/Reveal";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { learningObjectives } from "@/content";
+import { useCourse } from "@/context/CourseProvider";
 
 export function LearningObjectives() {
+  const { course } = useCourse();
+
   return (
     <section id="objectives" className="scroll-mt-24 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
-        <Reveal>
+        <Reveal key={`${course.id}-objectives-heading`}>
           <SectionHeading
-            eyebrow="Learning objectives"
+            eyebrow={`${course.code} learning objectives`}
             title="What learners will be able to demonstrate"
-            subtitle="Each objective maps 1:1 to a use case from the business request and is practised in a hands-on lab."
+            subtitle={`Objectives for the ${course.shortName} 2-day plan, mapped to the source request and hands-on practice.`}
           />
         </Reveal>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2">
-          {learningObjectives.map((obj, i) => (
-            <Reveal key={obj.id} delay={i * 0.04}>
+          {course.objectives.map((obj, i) => (
+            <Reveal key={`${course.id}-${obj.id}`} delay={i * 0.04}>
               <GlassCard className="flex h-full flex-col">
                 <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full border border-caipm/30 bg-caipm/10 text-sm font-semibold text-caipm">
                   {String(i + 1).padStart(2, "0")}
@@ -32,7 +36,7 @@ export function LearningObjectives() {
                   <span className="text-cpm-soft">Practice · </span>
                   {obj.practice}
                 </p>
-                <p className="mt-auto pt-4 text-sm leading-relaxed text-ivory/85">
+                <p className="mt-auto pt-4 text-sm leading-relaxed text-ivory">
                   <span className="text-caipm">Expected outcome · </span>
                   {obj.expectedOutcome}
                 </p>

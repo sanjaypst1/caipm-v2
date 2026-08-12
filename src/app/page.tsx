@@ -1,5 +1,6 @@
 import { Hero } from "@/components/hero/Hero";
 import { AgendaTimeline } from "@/components/sections/AgendaTimeline";
+import { CourseSelector } from "@/components/sections/CourseSelector";
 import { FinalCta, ProgrammeOutputs } from "@/components/sections/ProgrammeOutputs";
 import { LearningObjectives } from "@/components/sections/LearningObjectives";
 import { ToolsCurriculum } from "@/components/sections/ToolsCurriculum";
@@ -11,6 +12,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <CourseSelector />
       <WorkshopOverview />
       <ToolsCurriculum />
       <UseCases />

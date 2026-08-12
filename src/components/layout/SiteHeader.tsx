@@ -2,11 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { navSections, siteMeta } from "@/content/site";
+import { useCourse } from "@/context/CourseProvider";
 import { cn } from "@/lib/cn";
 
 export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const { course } = useCourse();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -27,10 +29,10 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 py-4">
         <a href="#top" className="group min-w-0">
           <p className="truncate font-display text-lg text-ivory group-hover:text-champagne">
-            CAIPM Training
+            AIPMM Learning
           </p>
           <p className="truncate text-[11px] tracking-wide text-mist">
-            {siteMeta.tagline}
+            {siteMeta.tagline} · Viewing {course.code}
           </p>
         </a>
 

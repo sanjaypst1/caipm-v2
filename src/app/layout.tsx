@@ -3,6 +3,7 @@ import { Fraunces, Outfit } from "next/font/google";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { siteMeta } from "@/content/site";
+import { CourseProvider } from "@/context/CourseProvider";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -42,9 +43,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col text-ivory">
         <div className="site-grid pointer-events-none fixed inset-0 -z-20 opacity-50" />
-        <SiteHeader />
-        <main className="flex-1">{children}</main>
-        <SiteFooter />
+        <CourseProvider>
+          <SiteHeader />
+          <main className="flex-1">{children}</main>
+          <SiteFooter />
+        </CourseProvider>
       </body>
     </html>
   );

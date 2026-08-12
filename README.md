@@ -1,22 +1,29 @@
-# CAIPM Hands-On Agent Programme
+# AIPMM CPM & CAIPM 2-Day Learning Programmes
 
-Two-day CAIPM training microsite based on the business team’s requested use cases:
+Select **CPM** or **CAIPM** on the site to view the matching 2-day learning plan.
 
-1. Project BRD Creation  
-2. Project Knowledge Agent  
-3. Change Impact Assessment  
-4. Executive Deck Generation  
+## Source documents
 
-Hands-on with **Copilot Studio** and **Rovo Studio Agents** (Jira, Confluence, JSM).
+- **CPM:** Certified Product Manager® (CPM) – AIPMM programme (AI Product Management focus + hands-on case studies)
+- **CAIPM:** CAIPM.docx (four project agent use cases with Copilot Studio / Rovo)
+
+## Course selector behaviour
+
+Choosing a course updates:
+
+- Overview
+- Curriculum
+- Focus areas / use cases
+- Learning objectives
+- 2-day agenda
+- Labs
+- Outputs
 
 ## Stack
 
-- Next.js (App Router) + React + TypeScript
-- Tailwind CSS v4
-- GSAP + ScrollTrigger
-- React Three Fiber / Three.js
-- Framer Motion
-- Static export (`output: "export"`)
+- Next.js + React + TypeScript + Tailwind CSS
+- GSAP + React Three Fiber + Framer Motion
+- Static export for GitHub Pages
 
 ## Local setup
 
@@ -27,18 +34,13 @@ npm run dev
 
 ## Content editing
 
-Editable copy lives in `src/content/`:
-
 | File | Purpose |
 |------|---------|
-| `site.ts` | Meta, nav, hero, overview, outputs, CTA |
-| `useCases.ts` | Four business-requested use cases |
-| `objectives.ts` | Learning objectives mapped to use cases |
-| `agenda.ts` | Day 1 / Day 2 agenda |
-| `activities.ts` | Hands-on labs |
-
-Programme design notes: `WORKSHOP_STRATEGY.md`.
+| `src/content/cpmCourse.ts` | Full CPM 2-day programme |
+| `src/content/caipmCourse.ts` | Full CAIPM 2-day programme |
+| `src/content/courses.ts` | Course registry |
+| `src/content/site.ts` | Shared shell / SEO |
 
 ## Deploy
 
-GitHub Pages workflow builds with `NEXT_PUBLIC_BASE_PATH=/caipm-v2` and publishes the `out/` folder.
+GitHub Pages workflow publishes to `/caipm-v2`.

@@ -1,29 +1,38 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Reveal } from "@/components/animations/Reveal";
 import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { useCases } from "@/content";
+import { useCourse } from "@/context/CourseProvider";
 import { cn } from "@/lib/cn";
 
 export function UseCases() {
-  const [active, setActive] = useState(useCases[0].id);
-  const current = useCases.find((u) => u.id === active)!;
+  const { course } = useCourse();
+  const items = course.focusItems;
+  const [active, setActive] = useState(items[0]?.id ?? "");
+
+  useEffect(() => {
+    setActive(course.focusItems[0]?.id ?? "");
+  }, [course.id, course.focusItems]);
+
+  const current = items.find((u) => u.id === active) ?? items[0];
+
+  if (!current) return null;
 
   return (
     <section id="use-cases" className="scroll-mt-24 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-6">
-        <Reveal>
+        <Reveal key={`${course.id}-focus-heading`}>
           <SectionHeading
-            eyebrow="Business-requested use cases"
-            title="Four CAIPM use cases to demonstrate practically"
-            subtitle="Taken directly from the business team request. The first two are the core foundation; the third and fourth are advanced applications."
+            eyebrow={course.focusIntro.eyebrow}
+            title={course.focusIntro.title}
+            subtitle={course.focusIntro.subtitle}
           />
         </Reveal>
 
-        <div className="mt-10 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
-          {useCases.map((uc) => (
+        <div className="mt-10 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+          {items.map((uc) => (
             <button
               key={uc.id}
               type="button"
@@ -45,7 +54,7 @@ export function UseCases() {
           ))}
         </div>
 
-        <Reveal key={current.id} className="mt-8">
+        <Reveal key={`${course.id}-${current.id}`} className="mt-8">
           <GlassCard hover={false}>
             <div className="flex flex-wrap items-center gap-3">
               <h3 className="font-display text-2xl text-ivory md:text-3xl">
@@ -62,14 +71,14 @@ export function UseCases() {
               {current.description.map((line) => (
                 <li
                   key={line}
-                  className="rounded-xl border border-line bg-ink-deep/40 px-4 py-3 text-sm leading-relaxed text-ivory/90"
+                  className="rounded-xl border border-line bg-ink-deep/40 px-4 py-3 text-sm leading-relaxed text-ivory"
                 >
                   {line}
                 </li>
               ))}
             </ul>
             <p className="mt-5 text-xs text-mist">
-              Demonstrate with · {current.platforms.join(" · ")}
+              Practise with · {current.platforms.join(" · ")}
             </p>
           </GlassCard>
         </Reveal>
