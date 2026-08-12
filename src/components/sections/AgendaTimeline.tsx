@@ -47,8 +47,8 @@ export function AgendaTimeline() {
       <div className="mx-auto max-w-7xl px-6">
         <SectionHeading
           eyebrow="2-day agenda"
-          title="An interactive timeline for foundation and advanced application"
-          subtitle="Day 1 builds the core BRD and Knowledge agents. Day 2 advances into impact assessment, executive decks, industry simulation, and action planning."
+          title="Day 1 foundation. Day 2 advanced application."
+          subtitle="Structured directly from the business request: core foundation use cases on Day 1; advanced business applications on Day 2."
         />
 
         <div className="mt-8 flex flex-wrap gap-3">
@@ -61,7 +61,7 @@ export function AgendaTimeline() {
                 "rounded-xl border px-5 py-3 text-left transition",
                 activeDay === d.day
                   ? "border-caipm/50 bg-caipm/15 text-ivory"
-                  : "border-line bg-white/5 text-mist hover:border-line hover:text-ivory",
+                  : "border-line bg-white/5 text-mist hover:text-ivory",
               )}
             >
               <p className="text-xs font-semibold uppercase tracking-[0.16em]">
@@ -86,7 +86,10 @@ export function AgendaTimeline() {
           </ul>
         </GlassCard>
 
-        <div ref={listRef} className="relative mt-10 space-y-4 before:absolute before:left-[11px] before:top-3 before:bottom-3 before:w-px before:bg-gradient-to-b before:from-caipm/50 before:via-cpm/30 before:to-champagne/40 md:before:left-[15px]">
+        <div
+          ref={listRef}
+          className="relative mt-10 space-y-4 before:absolute before:bottom-3 before:left-[11px] before:top-3 before:w-px before:bg-gradient-to-b before:from-caipm/50 before:via-cpm/30 before:to-champagne/40 md:before:left-[15px]"
+        >
           {day.sessions.map((session) => (
             <article
               key={`${day.day}-${session.time}`}

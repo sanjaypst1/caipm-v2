@@ -1,137 +1,87 @@
 export const siteMeta = {
-  title: "CAIPM Agent Workshop",
+  title: "CAIPM Training · 2-Day Hands-On Agent Programme",
   description:
-    "A premium 2-day, case-study-driven CAIPM workshop: build Project BRD, Knowledge, Change Impact, and Executive Deck agents with Copilot Studio and Rovo Studio Agents.",
-  tagline: "Hands-on AI agents for real project delivery.",
+    "Two-day CAIPM training covering Project BRD Creation, Project Knowledge Agent, Change Impact Assessment, and Executive Deck Generation—hands-on with Copilot Studio and Rovo Studio Agents.",
+  tagline: "Hands-on CAIPM training with Copilot Studio & Rovo Agents.",
 };
 
 export const navSections = [
   { id: "overview", label: "Overview" },
+  { id: "use-cases", label: "Use Cases" },
   { id: "objectives", label: "Objectives" },
-  { id: "agenda", label: "Agenda" },
-  { id: "engine", label: "Case Engine" },
-  { id: "industries", label: "Industries" },
-  { id: "activities", label: "Activities" },
-  { id: "scoping", label: "Scoping" },
-  { id: "value", label: "Value" },
-  { id: "deliverables", label: "Deliverables" },
+  { id: "agenda", label: "2-Day Agenda" },
+  { id: "activities", label: "Labs" },
+  { id: "outputs", label: "Outputs" },
 ] as const;
 
 export const heroContent = {
-  brand: "CAIPM Agent Workshop",
-  eyebrow: "Enterprise learning · Consulting-grade enablement",
-  headline: "CAIPM Agent Workshop",
+  brand: "CAIPM Training",
+  eyebrow: "CAIPM training · Practical agent demonstrations",
+  headline: "CAIPM Hands-On Agent Programme",
   positioning:
-    "A two-day, hands-on experience that turns your priority AI use cases—BRD creation, project knowledge, change impact, and executive decks—into practical Copilot Studio and Rovo Studio agent capability.",
-  badges: ["2-day workshop", "Case-study-driven", "Industry-adaptable"],
-  primaryCta: { label: "Explore Workshop", href: "#overview" },
-  secondaryCta: { label: "View 2-Day Agenda", href: "#agenda" },
-  tertiaryCta: { label: "See Industry Examples", href: "#industries" },
+    "A two-day, hands-on CAIPM training built around the four use cases identified by the business team—demonstrated practically with Copilot Studio and Rovo Studio Agents (Jira, Confluence, and JSM).",
+  badges: ["2-day programme", "Hands-on labs", "Copilot Studio + Rovo"],
+  primaryCta: { label: "Explore programme", href: "#overview" },
+  secondaryCta: { label: "View 2-day agenda", href: "#agenda" },
+  tertiaryCta: { label: "See use cases", href: "#use-cases" },
 };
 
 export const overviewContent = {
-  eyebrow: "Workshop overview",
-  title: "From fragmented project work to trusted AI agent patterns",
+  eyebrow: "Programme overview",
+  title: "Practical CAIPM training on four priority agent use cases",
   subtitle:
-    "Built directly from the business team’s CAIPM training request: demonstrate four priority use cases practically, with Copilot Studio and Rovo Studio Agents (Jira, Confluence, JSM) where applicable.",
-  whoFor:
-    "Project managers, business analysts, PMO leads, delivery leads, and AI champions who need to design and demonstrate enterprise project agents—not just talk about them.",
-  solves:
-    "Teams struggle to turn meeting sprawl, scattered knowledge, change pressure, and executive reporting into repeatable AI-assisted workflows with clear human governance.",
-  practice: [
-    "Capture and consolidate multi-session requirement transcripts into a structured BRD",
-    "Stand up a project knowledge agent across SharePoint, Teams, notes, and governance docs",
-    "Generate change impact assessments across scope, timeline, resources, and budget",
-    "Produce steering and portfolio decks—and explore template-referenced recreation",
+    "The business team requested that these use cases be covered as part of CAIPM training, demonstrated practically—preferably using Copilot Studio and Rovo Studio Agents where applicable.",
+  intent:
+    "Make the session as hands-on as possible so the team gets a practical understanding of how these use cases can be built using Copilot Studio and Rovo Studio Agents (Jira, Confluence, and JSM).",
+  foundationNote:
+    "Use cases 1 and 2 are the core foundation. Use cases 3 and 4 demonstrate more advanced business applications of AI agents.",
+  daySplit: [
+    {
+      day: "Day 1",
+      title: "Foundation",
+      items: ["Project BRD Creation", "Project Knowledge Agent"],
+    },
+    {
+      day: "Day 2",
+      title: "Advanced application",
+      items: ["Change Impact Assessment", "Executive Deck Generation"],
+    },
   ],
-  outcomes: [
-    "Working mental models for four production-relevant agent patterns",
-    "Artefacts: BRD draft, knowledge test log, impact assessment, deck draft",
-    "Quality and governance rubrics for AI-assisted project work",
-    "30–60–90 adoption plan tailored to the client’s programme context",
+  platforms: [
+    "Microsoft Copilot Studio",
+    "Atlassian Rovo Studio Agents",
+    "Jira · Confluence · JSM",
   ],
-  whyTwoDays:
-    "Day 1 locks the foundation use cases your team called core. Day 2 advances into impact assessment and executive storytelling—with industry simulation, SME coaching, and action planning. One day is enough for demos; two days builds capability.",
 };
 
-export const stakeholderValue = [
+export const programmeOutputs = [
   {
-    role: "Sales team",
-    value:
-      "A clear, client-ready story: four named use cases, two-day structure, industry packs, and tangible outputs that support scoping and proposal conversations.",
+    title: "Structured BRD draft",
+    detail:
+      "Generated from multi-session requirement-gathering transcripts in a predefined format.",
   },
   {
-    role: "SMEs",
-    value:
-      "A structured way to inject real templates, corpora, change examples, and compliance constraints without rebuilding the workshop from scratch.",
+    title: "Project knowledge agent",
+    detail:
+      "Agent that answers project questions using SharePoint, Teams, meeting notes, and governance/project documents.",
   },
   {
-    role: "Client sponsor",
-    value:
-      "Visible enablement tied to delivery pain—faster BRDs, faster answers, sharper impact views, better steering packs—with governance baked in.",
+    title: "Change impact assessment",
+    detail:
+      "Impact view across scope, timeline, resources, and budget, grounded in existing project information.",
   },
   {
-    role: "Learners",
-    value:
-      "Hands-on labs, peer critique, and artefacts they can take back to a live programme the following week.",
-  },
-  {
-    role: "Facilitators",
-    value:
-      "A repeatable blueprint: demo → lab → debrief → industry lens → coaching, with timing and fallback paths.",
-  },
-  {
-    role: "Business leaders",
-    value:
-      "Confidence that AI agent investment maps to PMO and delivery outcomes, not novelty demos.",
-  },
-];
-
-export const deliverables = [
-  {
-    title: "2-day workshop design",
-    detail: "Full agenda, learning goals, and timing model mapped to the four use cases.",
-  },
-  {
-    title: "Facilitator guide",
-    detail: "Opening scripts, lab instructions, debrief prompts, SME cues, and day-close routines.",
-  },
-  {
-    title: "Participant workbook",
-    detail: "Step-by-step lab sheets, rubrics, reflection prompts, and checklists.",
-  },
-  {
-    title: "Case study packs",
-    detail: "Shared programme narrative plus industry variant cards and sanitised sample data patterns.",
-  },
-  {
-    title: "Group activities & scenarios",
-    detail: "Lifecycle mapping, trap-question knowledge tests, impact debates, and Day 2 simulation.",
-  },
-  {
-    title: "Knowledge checks",
-    detail: "Scenario quizzes reinforcing quality, governance, and when not to automate.",
-  },
-  {
-    title: "Action planning template",
-    detail: "30–60–90 plan and role-based application checklist for sponsors and learners.",
-  },
-  {
-    title: "Optional reinforcement plan",
-    detail: "Post-workshop clinics, office hours, and adoption backlog patterns.",
+    title: "Executive / steering deck draft",
+    detail:
+      "Update deck from project reports and trackers, plus optional template-referenced recreation.",
   },
 ];
 
 export const finalCta = {
-  eyebrow: "Next step",
-  title: "Ready for scoping",
+  eyebrow: "Programme ready",
+  title: "Two days. Four use cases. Hands-on build practice.",
   subtitle:
-    "Confirm audience and industry context, validate SME inputs, and finalise the workshop blueprint for your client.",
-  steps: [
-    "Confirm audience and industry context",
-    "Validate SME inputs and sample artefacts",
-    "Finalise workshop blueprint and environment plan",
-  ],
-  primary: { label: "Start with overview", href: "#overview" },
-  secondary: { label: "Open scoping guide", href: "#scoping" },
+    "Day 1 establishes the BRD and Knowledge Agent foundation. Day 2 advances into Change Impact Assessment and Executive Deck Generation—using Copilot Studio and Rovo Studio Agents.",
+  primary: { label: "Review the agenda", href: "#agenda" },
+  secondary: { label: "Review the use cases", href: "#use-cases" },
 };

@@ -15,77 +15,59 @@ export function WorkshopOverview() {
           />
         </Reveal>
 
-        <div className="mt-10 grid gap-5 lg:grid-cols-2">
-          <Reveal delay={0.05}>
-            <GlassCard>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-caipm">
-                Who it is for
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
-                {overviewContent.whoFor}
-              </p>
-            </GlassCard>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <GlassCard>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
-                What it solves
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-mist md:text-base">
-                {overviewContent.solves}
-              </p>
-            </GlassCard>
-          </Reveal>
-        </div>
+        <Reveal className="mt-10">
+          <GlassCard hover={false}>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-caipm">
+              Training intent
+            </p>
+            <p className="mt-3 max-w-4xl text-sm leading-relaxed text-mist md:text-base">
+              {overviewContent.intent}
+            </p>
+            <p className="mt-4 max-w-4xl text-sm leading-relaxed text-ivory/90">
+              {overviewContent.foundationNote}
+            </p>
+          </GlassCard>
+        </Reveal>
 
-        <div className="mt-5 grid gap-5 lg:grid-cols-3">
-          <Reveal delay={0.08} className="lg:col-span-2">
-            <GlassCard>
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cpm-soft">
-                What learners will practice
-              </p>
-              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-                {overviewContent.practice.map((item) => (
-                  <li
-                    key={item}
-                    className="rounded-xl border border-line bg-ink-deep/40 px-4 py-3 text-sm leading-relaxed text-ivory/90"
-                  >
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </GlassCard>
-          </Reveal>
-          <Reveal delay={0.12}>
-            <GlassCard className="h-full">
-              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-overlap">
-                Why two days
-              </p>
-              <p className="mt-3 text-sm leading-relaxed text-mist">
-                {overviewContent.whyTwoDays}
-              </p>
-              <div className="mt-5 space-y-2">
-                <p className="text-xs text-mist">Foundation</p>
-                <p className="text-sm text-ivory">
-                  {useCasePriority.foundation.join(" · ")}
+        <div className="mt-5 grid gap-5 lg:grid-cols-2">
+          {overviewContent.daySplit.map((block) => (
+            <Reveal key={block.day}>
+              <GlassCard className="h-full">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-champagne">
+                  {block.day} · {block.title}
                 </p>
-                <p className="pt-2 text-xs text-mist">Advanced</p>
-                <p className="text-sm text-ivory">
-                  {useCasePriority.advanced.join(" · ")}
-                </p>
-              </div>
-            </GlassCard>
-          </Reveal>
-        </div>
-
-        <Reveal delay={0.1}>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {overviewContent.outcomes.map((outcome) => (
-              <GlassCard key={outcome} className="p-5">
-                <p className="text-sm leading-relaxed text-ivory/90">{outcome}</p>
+                <ul className="mt-4 space-y-2">
+                  {block.items.map((item) => (
+                    <li
+                      key={item}
+                      className="rounded-xl border border-line bg-ink-deep/40 px-4 py-3 text-sm text-ivory"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </GlassCard>
-            ))}
-          </div>
+            </Reveal>
+          ))}
+        </div>
+
+        <Reveal className="mt-5">
+          <GlassCard hover={false}>
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cpm-soft">
+              Platforms
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {overviewContent.platforms.map((p) => (
+                <span
+                  key={p}
+                  className="rounded-full border border-line bg-white/5 px-3.5 py-1.5 text-xs text-mist"
+                >
+                  {p}
+                </span>
+              ))}
+            </div>
+            <p className="mt-4 text-sm text-mist">{useCasePriority.note}</p>
+          </GlassCard>
         </Reveal>
       </div>
     </section>

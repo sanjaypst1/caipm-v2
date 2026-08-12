@@ -9,9 +9,9 @@ export function WorkshopActivities() {
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="Workshop activities"
-            title="Document use cases converted into buildable labs"
-            subtitle="Each activity turns a requested demonstration into timed instructions, debrief questions, and a concrete output."
+            eyebrow="Hands-on labs"
+            title="Use cases converted into practical build sessions"
+            subtitle="Each lab is designed so the trainer can demonstrate the use case practically with Copilot Studio and Rovo Studio Agents."
           />
         </Reveal>
 
@@ -23,6 +23,9 @@ export function WorkshopActivities() {
                   <h3 className="font-display text-xl text-ivory">
                     {activity.name}
                   </h3>
+                  <span className="rounded-full border border-line px-2.5 py-1 text-[11px] text-mist">
+                    Day {activity.day}
+                  </span>
                   <span className="rounded-full border border-line px-2.5 py-1 text-[11px] text-mist">
                     {activity.duration}
                   </span>

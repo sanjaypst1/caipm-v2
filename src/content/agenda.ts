@@ -18,141 +18,113 @@ export type WorkshopDay = {
 export const workshopDays: WorkshopDay[] = [
   {
     day: 1,
-    theme: "Foundations — Capture, Structure, and Know",
+    theme: "Foundation — BRD Creation & Project Knowledge Agent",
     focus:
-      "Core foundation use cases: Project BRD Creation and Project Knowledge Agent.",
+      "Core foundation use cases requested by the business team: Project BRD Creation and Project Knowledge Agent.",
     learningGoals: [
-      "Frame AI agents inside the project lifecycle",
-      "Build a transcript-to-BRD workflow",
-      "Stand up a project knowledge retrieval pattern",
-      "Define a quality bar for AI-assisted artefacts",
+      "Demonstrate multi-session transcript capture into a structured BRD",
+      "Demonstrate a project knowledge agent across SharePoint, Teams, notes, and governance documents",
+      "Practise builds in Copilot Studio and Rovo Studio Agents where applicable",
     ],
     sessions: [
       {
-        time: "09:00–09:30",
-        title: "Open & context setting",
-        purpose: "Align on stakes, success criteria, and tooling landscape.",
-        activity: "Facilitator briefing, learner goals, environment check.",
-        output: "Personal learning intent cards.",
-        facilitatorNote:
-          "Name the four use cases early. Confirm Copilot Studio / Rovo access before labs.",
-      },
-      {
-        time: "09:30–10:15",
-        title: "AI agents in the project lifecycle",
-        purpose: "Map BRD, knowledge, change, and decks to delivery stages.",
-        activity: "Guided lifecycle mapping in pairs.",
-        output: "Annotated project lifecycle map.",
-        facilitatorNote:
-          "Keep theory short—use mapping to surface where pain is real for this cohort.",
-      },
-      {
-        time: "10:30–12:15",
-        title: "Use Case 1 — Project BRD Creation",
+        time: "09:00–09:45",
+        title: "Programme open & use-case framing",
         purpose:
-          "Capture multi-session transcripts, finalise requirements, generate a structured BRD.",
-        activity: "Live demo + paired build lab in Copilot Studio / Rovo.",
-        output: "BRD draft v1 in predefined format.",
+          "Align on the four requested CAIPM use cases, platform options, and the Day 1 foundation focus.",
+        activity:
+          "Facilitator walkthrough of the business request, success criteria, and lab setup for Copilot Studio / Rovo.",
+        output: "Shared understanding of Day 1 foundation goals.",
         facilitatorNote:
-          "Use a multi-meeting transcript pack. Enforce template fidelity over prose length.",
+          "Keep framing short. Emphasise hands-on demonstration over theory.",
       },
       {
-        time: "13:00–14:30",
-        title: "Use Case 2 — Project Knowledge Agent",
+        time: "09:45–12:30",
+        title: "Lab — Project BRD Creation",
         purpose:
-          "Answer project questions across SharePoint, Teams, notes, and governance docs.",
-        activity: "Connect sources, run Q&A, challenge with trap questions.",
-        output: "Knowledge agent checklist + Q&A test log.",
+          "Capture and consolidate requirement-gathering transcripts, finalise requirements, and generate a structured BRD.",
+        activity:
+          "Live demonstration + hands-on build using multi-session transcripts and a predefined BRD format.",
+        output: "Structured BRD draft.",
         facilitatorNote:
-          "Highlight permissions and citation behaviour. Celebrate good ‘I don’t know’ answers.",
+          "Cover all three requested steps: capture/consolidate, analyse/finalise, generate BRD.",
       },
       {
-        time: "14:45–16:00",
-        title: "Industry lens & quality bar",
-        purpose: "Adapt foundation agents to sector language and controls.",
-        activity: "Group critique of BRD and Q&A outputs using industry cards.",
-        output: "Shared quality rubric.",
+        time: "13:15–16:15",
+        title: "Lab — Project Knowledge Agent",
+        purpose:
+          "Create an agent that answers project-specific questions from SharePoint, Teams, meeting notes, and governance/project documents.",
+        activity:
+          "Live demonstration + hands-on configuration and Q&A testing across project sources (including Jira/Confluence/JSM via Rovo where applicable).",
+        output: "Working knowledge-agent demo and sample Q&A set.",
         facilitatorNote:
-          "Invite SME commentary on what would fail in their world.",
+          "Show how teams avoid manual multi-source search. Keep answers grounded in available project information.",
       },
       {
-        time: "16:00–17:00",
-        title: "Reflection, knowledge check & close",
-        purpose: "Consolidate Day 1 and preview advanced applications.",
-        activity: "Peer debrief, short scenario quiz, overnight brief.",
-        output: "Day 1 reflection notes.",
+        time: "16:15–17:00",
+        title: "Day 1 recap & Day 2 preview",
+        purpose:
+          "Confirm foundation outputs and preview advanced applications: Change Impact Assessment and Executive Deck Generation.",
+        activity: "Group recap of what was built and remaining questions.",
+        output: "Day 1 artefact checklist.",
         facilitatorNote:
-          "End with artefact inventory so Day 2 starts from evidence, not memory.",
+          "Confirm environment readiness for Day 2 advanced labs.",
       },
     ],
   },
   {
     day: 2,
-    theme: "Advanced Application — Assess Impact and Brief Executives",
+    theme: "Advanced — Change Impact Assessment & Executive Deck Generation",
     focus:
-      "Advanced use cases: Change Impact Assessment and Executive Deck Generation, plus industry simulation.",
+      "Advanced business applications requested by the business team: Change Impact Assessment and Executive Deck Generation.",
     learningGoals: [
-      "Produce structured change impact assessments",
-      "Generate executive-ready update decks from project data",
-      "Explore template-referenced deck recreation",
-      "Convert learning into a workplace adoption plan",
+      "Demonstrate change impact assessment across scope, timeline, resources, and budget",
+      "Demonstrate executive/steering/portfolio deck generation from project reports and trackers",
+      "Explore the template-referenced deck scenario",
     ],
     sessions: [
       {
-        time: "09:00–09:20",
+        time: "09:00–09:30",
         title: "Day 2 open",
-        purpose: "Reconnect and surface overnight insights.",
-        activity: "Stand-up share of hotspots from Day 1 artefacts.",
-        output: "Hotspots list for coaching focus.",
-        facilitatorNote: "Cluster themes—data quality, template drift, permissions.",
-      },
-      {
-        time: "09:20–11:00",
-        title: "Use Case 3 — Change Impact Assessment",
         purpose:
-          "Analyse change requests across scope, timeline, resources, and budget.",
-        activity: "Demo + lab using project documents and a change request pack.",
-        output: "Impact assessment memo.",
+          "Reconnect to Day 1 foundation agents and shift into advanced applications.",
+        activity: "Brief recap and advanced-lab briefing.",
+        output: "Day 2 focus confirmed.",
         facilitatorNote:
-          "Force explicit assumptions. Ask: would CAB accept this evidence?",
+          "Reuse Day 1 project context where possible so advanced labs feel continuous.",
       },
       {
-        time: "11:15–13:00",
-        title: "Use Case 4 — Executive Deck Generation",
+        time: "09:30–12:30",
+        title: "Lab — Change Impact Assessment",
         purpose:
-          "Create steering / portfolio / project update decks; explore template-style recreation.",
-        activity: "Reports + trackers → deck draft; optional reference deck pass.",
-        output: "Executive deck draft + template notes.",
-        facilitatorNote:
-          "Prioritise narrative clarity and KPI honesty over slide count.",
-      },
-      {
-        time: "13:45–15:15",
-        title: "Industry case simulation",
-        purpose: "Run an end-to-end mini scenario as a delivery team.",
+          "Analyse requirement/change requests and generate impact across scope, timeline, resources, and budget using existing project information.",
         activity:
-          "Team simulation: knowledge check → change → executive brief.",
-        output: "Team presentation pack.",
+          "Live demonstration + hands-on build of an impact-assessment flow grounded in project documents.",
+        output: "Change impact assessment.",
         facilitatorNote:
-          "Assign roles (BA, PM, PMO, sponsor). Time-box like a real steering prep.",
+          "Ensure all four dimensions from the request are explicitly covered.",
       },
       {
-        time: "15:30–16:20",
-        title: "Feedback & coaching clinic",
-        purpose: "Elevate quality, risk posture, and executive fitness.",
-        activity: "Facilitator + SME coaching on team outputs.",
-        output: "Annotated feedback notes.",
+        time: "13:15–16:00",
+        title: "Lab — Executive Deck Generation",
+        purpose:
+          "Generate steering committee, portfolio, or project update decks from reports, trackers, and project information; explore template-referenced recreation.",
+        activity:
+          "Live demonstration + hands-on deck generation, then optional reference-template scenario with new data/context.",
+        output: "Executive/update deck draft + template-scenario notes.",
         facilitatorNote:
-          "SME plays ‘hostile-but-fair’ steering member for realism.",
+          "Treat the reference/template scenario as an explicit stretch path from the business request.",
       },
       {
-        time: "16:20–17:15",
-        title: "Action planning & close",
-        purpose: "Convert capability into commitments and client outputs.",
-        activity: "30–60–90 planning, gallery walk, closing commitments.",
-        output: "Action plan + workshop artefact pack.",
+        time: "16:00–17:00",
+        title: "Programme close & practical takeaways",
+        purpose:
+          "Consolidate the four demonstrated use cases and confirm practical understanding of how they can be built.",
+        activity:
+          "Walkthrough of artefacts produced across both days and remaining build questions.",
+        output: "Completed four-use-case artefact set.",
         facilitatorNote:
-          "Capture sponsor next steps live. Leave no orphan enthusiasm.",
+          "Close against the original request: hands-on practical understanding using Copilot Studio and Rovo Studio Agents.",
       },
     ],
   },

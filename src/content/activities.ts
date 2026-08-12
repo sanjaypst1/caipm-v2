@@ -4,6 +4,7 @@ export type WorkshopActivity = {
   objective: string;
   format: string;
   duration: string;
+  day: 1 | 2;
   instructions: string[];
   debriefQuestions: string[];
   output: string;
@@ -11,114 +12,83 @@ export type WorkshopActivity = {
 
 export const activities: WorkshopActivity[] = [
   {
-    id: "lifecycle-map",
-    name: "Project lifecycle agent mapping",
-    objective:
-      "Locate where BRD, knowledge, change, and deck agents create leverage in the delivery lifecycle.",
-    format: "Paired mapping · plenary share",
-    duration: "45 min",
-    instructions: [
-      "Sketch your current project lifecycle stages.",
-      "Place each of the four use cases on the map.",
-      "Mark friction points AI could reduce—and points that must stay human.",
-    ],
-    debriefQuestions: [
-      "Where is the cost of delay highest today?",
-      "Which placement would your sponsor challenge?",
-    ],
-    output: "Annotated lifecycle map",
-  },
-  {
     id: "brd-lab",
-    name: "Transcript-to-BRD build lab",
+    name: "Project BRD Creation lab",
     objective:
-      "Practically demonstrate Project BRD Creation from multi-session transcripts.",
-    format: "Demo + paired lab",
-    duration: "105 min",
+      "Demonstrate capturing multi-session requirement transcripts and generating a structured BRD.",
+    format: "Demo + hands-on lab",
+    duration: "~2.75 hrs",
+    day: 1,
     instructions: [
-      "Ingest the multi-session transcript pack.",
-      "Extract and reconcile requirements across sessions.",
-      "Generate a structured BRD in the predefined template.",
-      "Peer-review against completeness and invented-scope checks.",
+      "Load requirement-gathering meeting transcripts from multiple sessions.",
+      "Consolidate and analyse the discussions to identify and finalise requirements.",
+      "Generate a structured BRD in the predefined format.",
+      "Review the draft for completeness against the source sessions.",
     ],
     debriefQuestions: [
-      "What did the agent miss between sessions?",
-      "Would you sign this BRD tomorrow morning?",
+      "Were requirements consistently captured across sessions?",
+      "Does the BRD follow the predefined format?",
     ],
-    output: "BRD draft v1",
+    output: "Structured BRD draft",
   },
   {
     id: "knowledge-lab",
-    name: "Project knowledge agent lab",
+    name: "Project Knowledge Agent lab",
     objective:
-      "Show how teams access project answers without manual multi-source search.",
-    format: "Demo + lab + trap-question challenge",
-    duration: "90 min",
+      "Demonstrate an agent that answers project questions from SharePoint, Teams, meeting notes, and governance/project documents.",
+    format: "Demo + hands-on lab",
+    duration: "~3 hrs",
+    day: 1,
     instructions: [
-      "Connect SharePoint / Teams / notes / governance sources (and Confluence / Jira where using Rovo).",
-      "Run a standard Q&A set.",
-      "Attack the agent with trap questions and stale-doc scenarios.",
-      "Log answers, sources, and failures.",
+      "Connect project knowledge sources (SharePoint, Teams, meeting notes, governance/project documents).",
+      "Where using Rovo, include relevant Jira, Confluence, and JSM project context.",
+      "Ask project-specific questions and validate answers against source information.",
+      "Demonstrate reduced need for manual multi-source search.",
     ],
     debriefQuestions: [
-      "When should the agent refuse?",
-      "Which source conflicts did you uncover?",
+      "Can the agent answer from the available project sources?",
+      "Where does it fail when information is missing or conflicting?",
     ],
-    output: "Q&A test log + source checklist",
+    output: "Knowledge-agent demo + sample Q&A",
   },
   {
     id: "impact-lab",
-    name: "Change impact assessment lab",
+    name: "Change Impact Assessment lab",
     objective:
-      "Generate impact across scope, timeline, resources, and budget from project context.",
-    format: "Demo + paired lab",
-    duration: "100 min",
+      "Demonstrate impact assessment across scope, timeline, resources, and budget using existing project information.",
+    format: "Demo + hands-on lab",
+    duration: "~3 hrs",
+    day: 2,
     instructions: [
-      "Load the change request and relevant project documents.",
-      "Produce an impact assessment across the four dimensions.",
-      "Call out assumptions and evidence gaps explicitly.",
+      "Provide a requirement/change request and supporting project documents.",
+      "Generate an impact assessment across scope, timeline, resources, and budget.",
+      "Confirm the assessment leverages existing project information.",
+      "Review gaps or assumptions that need human confirmation.",
     ],
     debriefQuestions: [
-      "What would CAB ask next?",
-      "Which dimension is least evidenced?",
+      "Are all four impact dimensions covered?",
+      "Is the assessment grounded in existing project information?",
     ],
-    output: "Impact assessment memo",
+    output: "Change impact assessment",
   },
   {
     id: "deck-lab",
-    name: "Executive deck generation lab",
+    name: "Executive Deck Generation lab",
     objective:
-      "Draft steering or portfolio updates from reports/trackers; explore template-referenced recreation.",
-    format: "Demo + lab",
-    duration: "105 min",
+      "Demonstrate steering/portfolio/project update deck generation, including a template-referenced scenario.",
+    format: "Demo + hands-on lab",
+    duration: "~2.75 hrs",
+    day: 2,
     instructions: [
-      "Assemble inputs from project reports and trackers.",
-      "Generate an executive update deck.",
-      "Optionally provide a reference deck and recreate structure/style with new data.",
-      "Critique narrative fitness for steering.",
+      "Provide project reports, trackers, and other available project information.",
+      "Generate a steering committee, portfolio, or project update deck.",
+      "Optionally provide an existing presentation as a reference/template.",
+      "Recreate a similar deck using new data and context provided by the user.",
     ],
     debriefQuestions: [
-      "What must a human rewrite before this reaches the board?",
-      "Where did template transfer help vs. distort?",
+      "Does the deck reflect the available project information?",
+      "How well did the template-referenced recreation follow the reference style/structure?",
     ],
-    output: "Deck draft + template notes",
-  },
-  {
-    id: "simulation",
-    name: "Industry end-to-end simulation",
-    objective:
-      "Apply all four patterns in an industry-contextual team scenario.",
-    format: "Team simulation · gallery walk",
-    duration: "90 min",
-    instructions: [
-      "Receive an industry scenario card.",
-      "Run a compressed path: knowledge check → change impact → executive brief.",
-      "Present to a simulated steering panel (facilitator + SME).",
-    ],
-    debriefQuestions: [
-      "What broke first under time pressure?",
-      "Which artefact would you trust in production today?",
-    ],
-    output: "Team presentation pack",
+    output: "Executive/update deck draft + template-scenario notes",
   },
 ];
