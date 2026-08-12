@@ -1,10 +1,8 @@
 # CAIPM Hands-On Agent Programme — 2-Day Design
 
-**Source of truth:** Business team request (`CAIPM.docx`)
+**Source of truth for use cases:** Business team request (`CAIPM.docx`)
 
-## Request summary
-
-The business team identified four use cases for CAIPM training and asked that they be demonstrated practically, preferably using **Copilot Studio** and **Rovo Studio Agents** (Jira, Confluence, JSM).
+## Requested use cases
 
 | # | Use case | Priority | Day |
 |---|----------|----------|-----|
@@ -13,34 +11,27 @@ The business team identified four use cases for CAIPM training and asked that th
 | 3 | Change Impact Assessment | Advanced | Day 2 |
 | 4 | Executive Deck Generation | Advanced | Day 2 |
 
-### Use case detail (from the request)
+## Enabling curriculum added for practical delivery
 
-1. **Project BRD Creation** — Capture/consolidate multi-session requirement-gathering transcripts; analyse discussions to finalise requirements; generate a structured BRD in a predefined format.
-2. **Project Knowledge Agent** — Answer project-specific questions using SharePoint, Teams, meeting notes, and governance/project documents so teams avoid manual multi-source search.
-3. **Change Impact Assessment** — Analyse requirement/change requests and produce impact across scope, timeline, resources, and budget using existing project information.
-4. **Executive Deck Generation** — Generate steering/portfolio/project update decks from reports and trackers; explore recreating a similar deck from a reference/template with new data and context.
+To make the labs repeatable, the programme also teaches:
 
-**Training intent:** Make the session as hands-on as possible so the team gets a practical understanding of how these use cases can be built.
+- **Prompt engineering** — creating structured prompts for each use case
+- **Cursor AI** — iterate prompts, templates, and artefact cleanup
+- **GitHub** — version prompt packs, samples, and lab outputs
+- **Microsoft Copilot / Copilot Studio** — primary build and demonstration platform
+- **Jira · Confluence · JSM** — project knowledge and evidence sources
+- **Rovo Studio Agents** — Atlassian-side agent patterns where applicable
 
-## 2-day programme structure
+## 2-day structure
 
-### Day 1 — Foundation
-- Project BRD Creation lab
-- Project Knowledge Agent lab
-- Recap and Day 2 preview
+### Day 1
+1. Prompt engineering & toolchain setup (Cursor AI, GitHub, Copilot, Jira, Confluence)
+2. Project BRD Creation lab
+3. Project Knowledge Agent lab
+4. GitHub packaging + Day 2 preview
 
-### Day 2 — Advanced application
-- Change Impact Assessment lab
-- Executive Deck Generation lab (including template-referenced scenario)
-- Programme close against the four requested artefacts
-
-## Programme outputs
-
-- Structured BRD draft
-- Project knowledge agent demonstration / sample Q&A
-- Change impact assessment
-- Executive/update deck draft (+ template-scenario notes)
-
-## Website content rule
-
-Site copy is limited to the Word document request plus the 2-day learning structure derived from it. Industry packs, sales scoping, and unrelated consulting packaging are intentionally excluded from the page.
+### Day 2
+1. Advanced prompt patterns
+2. Change Impact Assessment lab
+3. Executive Deck Generation lab (including template-referenced scenario)
+4. Programme close + GitHub reuse pack

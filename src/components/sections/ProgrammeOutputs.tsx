@@ -11,17 +11,17 @@ export function ProgrammeOutputs() {
         <Reveal>
           <SectionHeading
             eyebrow="Programme outputs"
-            title="What the team will have demonstrated by the end of Day 2"
-            subtitle="Four practical artefacts—one for each use case in the business request."
+            title="What the team will have by the end of Day 2"
+            subtitle="Prompt packs and toolchain artefacts plus the four practical use-case outputs from the business request."
           />
         </Reveal>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {programmeOutputs.map((item, i) => (
             <Reveal key={item.title} delay={i * 0.03}>
               <GlassCard className="h-full">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-caipm">
-                  Use case {i + 1}
+                  Output {String(i + 1).padStart(2, "0")}
                 </p>
                 <h3 className="mt-2 font-display text-lg text-ivory">
                   {item.title}
@@ -43,7 +43,7 @@ export function FinalCta() {
     <section id="cta" className="scroll-mt-24 pb-24 pt-8 md:pb-32">
       <div className="mx-auto max-w-7xl px-6">
         <Reveal>
-          <div className="relative overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-cpm/20 via-ink-elevated to-caipm/15 p-8 md:p-12">
+          <div className="relative overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-cpm/15 via-white to-caipm/15 p-8 md:p-12">
             <div className="pointer-events-none absolute inset-x-0 top-0 h-px glow-line" />
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-caipm">
               {finalCta.eyebrow}

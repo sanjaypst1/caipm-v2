@@ -18,80 +18,83 @@ export type WorkshopDay = {
 export const workshopDays: WorkshopDay[] = [
   {
     day: 1,
-    theme: "Foundation — BRD Creation & Project Knowledge Agent",
+    theme: "Prompts, tools & foundation use cases",
     focus:
-      "Core foundation use cases requested by the business team: Project BRD Creation and Project Knowledge Agent.",
+      "Learn prompt engineering and the delivery toolchain (Cursor AI, GitHub, Copilot), then build the foundation use cases: Project BRD Creation and Project Knowledge Agent.",
     learningGoals: [
-      "Demonstrate multi-session transcript capture into a structured BRD",
-      "Demonstrate a project knowledge agent across SharePoint, Teams, notes, and governance documents",
-      "Practise builds in Copilot Studio and Rovo Studio Agents where applicable",
+      "Create structured prompts using prompt engineering",
+      "Practise with Cursor AI, GitHub, and Copilot",
+      "Demonstrate transcript-to-BRD creation",
+      "Demonstrate a project knowledge agent across SharePoint/Teams docs and Jira/Confluence where applicable",
     ],
     sessions: [
       {
-        time: "09:00–09:45",
-        title: "Programme open & use-case framing",
+        time: "09:00–10:15",
+        title: "Prompt engineering & toolchain setup",
         purpose:
-          "Align on the four requested CAIPM use cases, platform options, and the Day 1 foundation focus.",
+          "Learn how to create effective prompts and prepare Cursor AI, GitHub, Copilot, Jira, and Confluence for the labs.",
         activity:
-          "Facilitator walkthrough of the business request, success criteria, and lab setup for Copilot Studio / Rovo.",
-        output: "Shared understanding of Day 1 foundation goals.",
+          "Guided practice: role/context/format prompts; open Cursor AI; connect GitHub folder; confirm Copilot / Copilot Studio and Jira–Confluence access.",
+        output: "Starter prompt pack + lab environment checklist.",
         facilitatorNote:
-          "Keep framing short. Emphasise hands-on demonstration over theory.",
+          "Keep this practical. Every later lab should reuse the same prompt pattern and tools.",
       },
       {
-        time: "09:45–12:30",
+        time: "10:30–12:45",
         title: "Lab — Project BRD Creation",
         purpose:
           "Capture and consolidate requirement-gathering transcripts, finalise requirements, and generate a structured BRD.",
         activity:
-          "Live demonstration + hands-on build using multi-session transcripts and a predefined BRD format.",
-        output: "Structured BRD draft.",
+          "Build with Copilot Studio / Copilot + Cursor AI prompt iteration; store BRD draft and prompts in GitHub.",
+        output: "Structured BRD draft + BRD prompt template.",
         facilitatorNote:
-          "Cover all three requested steps: capture/consolidate, analyse/finalise, generate BRD.",
+          "Cover capture/consolidate, analyse/finalise, and generate BRD in the predefined format.",
       },
       {
-        time: "13:15–16:15",
+        time: "13:30–16:15",
         title: "Lab — Project Knowledge Agent",
         purpose:
-          "Create an agent that answers project-specific questions from SharePoint, Teams, meeting notes, and governance/project documents.",
+          "Create an agent that answers project questions from SharePoint, Teams, meeting notes, governance docs, and Jira/Confluence/JSM where applicable.",
         activity:
-          "Live demonstration + hands-on configuration and Q&A testing across project sources (including Jira/Confluence/JSM via Rovo where applicable).",
-        output: "Working knowledge-agent demo and sample Q&A set.",
+          "Configure knowledge sources in Copilot Studio and/or Rovo; write retrieval prompts; test Q&A against project data.",
+        output: "Working knowledge-agent demo + sample Q&A set.",
         facilitatorNote:
-          "Show how teams avoid manual multi-source search. Keep answers grounded in available project information.",
+          "Show Jira and Confluence as first-class sources via Rovo where available.",
       },
       {
         time: "16:15–17:00",
-        title: "Day 1 recap & Day 2 preview",
+        title: "Day 1 recap & GitHub packaging",
         purpose:
-          "Confirm foundation outputs and preview advanced applications: Change Impact Assessment and Executive Deck Generation.",
-        activity: "Group recap of what was built and remaining questions.",
-        output: "Day 1 artefact checklist.",
+          "Confirm foundation outputs and package prompts/artefacts for Day 2.",
+        activity: "Commit prompt pack and Day 1 outputs to GitHub; preview advanced labs.",
+        output: "Day 1 GitHub folder + artefact checklist.",
         facilitatorNote:
-          "Confirm environment readiness for Day 2 advanced labs.",
+          "Reinforce that prompts + versioned artefacts are part of the learning, not extras.",
       },
     ],
   },
   {
     day: 2,
-    theme: "Advanced — Change Impact Assessment & Executive Deck Generation",
+    theme: "Advanced use cases with the same toolchain",
     focus:
-      "Advanced business applications requested by the business team: Change Impact Assessment and Executive Deck Generation.",
+      "Apply prompt engineering and the same tools to Change Impact Assessment and Executive Deck Generation.",
     learningGoals: [
-      "Demonstrate change impact assessment across scope, timeline, resources, and budget",
-      "Demonstrate executive/steering/portfolio deck generation from project reports and trackers",
+      "Apply analysis prompts for change impact across scope, timeline, resources, and budget",
+      "Apply storytelling prompts for executive/steering decks",
+      "Continue using Cursor AI, GitHub, Copilot, Jira, and Confluence",
       "Explore the template-referenced deck scenario",
     ],
     sessions: [
       {
         time: "09:00–09:30",
-        title: "Day 2 open",
+        title: "Day 2 open — advanced prompt patterns",
         purpose:
-          "Reconnect to Day 1 foundation agents and shift into advanced applications.",
-        activity: "Brief recap and advanced-lab briefing.",
-        output: "Day 2 focus confirmed.",
+          "Extend Day 1 prompt patterns for analysis and executive storytelling.",
+        activity:
+          "Quick Cursor AI practice: impact rubric prompts and deck-structure prompts.",
+        output: "Advanced prompt patterns ready for labs.",
         facilitatorNote:
-          "Reuse Day 1 project context where possible so advanced labs feel continuous.",
+          "Reuse Day 1 project context so advanced labs feel continuous.",
       },
       {
         time: "09:30–12:30",
@@ -99,8 +102,8 @@ export const workshopDays: WorkshopDay[] = [
         purpose:
           "Analyse requirement/change requests and generate impact across scope, timeline, resources, and budget using existing project information.",
         activity:
-          "Live demonstration + hands-on build of an impact-assessment flow grounded in project documents.",
-        output: "Change impact assessment.",
+          "Hands-on build with Copilot Studio / Rovo; pull evidence from project docs, Jira, and Confluence; refine with Cursor AI prompts.",
+        output: "Change impact assessment + impact prompt template.",
         facilitatorNote:
           "Ensure all four dimensions from the request are explicitly covered.",
       },
@@ -108,23 +111,23 @@ export const workshopDays: WorkshopDay[] = [
         time: "13:15–16:00",
         title: "Lab — Executive Deck Generation",
         purpose:
-          "Generate steering committee, portfolio, or project update decks from reports, trackers, and project information; explore template-referenced recreation.",
+          "Generate steering/portfolio/project update decks from reports and trackers; explore template-referenced recreation.",
         activity:
-          "Live demonstration + hands-on deck generation, then optional reference-template scenario with new data/context.",
+          "Generate deck with Copilot / Copilot Studio; iterate narrative in Cursor AI; optionally recreate from a reference template with new data.",
         output: "Executive/update deck draft + template-scenario notes.",
         facilitatorNote:
           "Treat the reference/template scenario as an explicit stretch path from the business request.",
       },
       {
         time: "16:00–17:00",
-        title: "Programme close & practical takeaways",
+        title: "Programme close — GitHub reuse pack",
         purpose:
-          "Consolidate the four demonstrated use cases and confirm practical understanding of how they can be built.",
+          "Consolidate the four use cases, prompt pack, and toolchain takeaways.",
         activity:
-          "Walkthrough of artefacts produced across both days and remaining build questions.",
-        output: "Completed four-use-case artefact set.",
+          "Final GitHub packaging of prompts, samples, and outputs; walkthrough of what the team can reuse.",
+        output: "Completed four-use-case artefact set + shared GitHub pack.",
         facilitatorNote:
-          "Close against the original request: hands-on practical understanding using Copilot Studio and Rovo Studio Agents.",
+          "Close against the original request: practical understanding using Copilot Studio and Rovo Studio Agents, now supported by prompt engineering and the toolchain.",
       },
     ],
   },

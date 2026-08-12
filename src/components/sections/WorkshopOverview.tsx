@@ -40,7 +40,7 @@ export function WorkshopOverview() {
                   {block.items.map((item) => (
                     <li
                       key={item}
-                      className="rounded-xl border border-line bg-ink-deep/40 px-4 py-3 text-sm text-ivory"
+                      className="rounded-xl border border-line bg-ink-deep/80 px-4 py-3 text-sm text-ivory"
                     >
                       {item}
                     </li>
@@ -53,14 +53,14 @@ export function WorkshopOverview() {
 
         <Reveal className="mt-5">
           <GlassCard hover={false}>
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cpm-soft">
-              Platforms
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cpm-deep">
+              Tools & platforms in the curriculum
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               {overviewContent.platforms.map((p) => (
                 <span
                   key={p}
-                  className="rounded-full border border-line bg-white/5 px-3.5 py-1.5 text-xs text-mist"
+                  className="rounded-full border border-line bg-white px-3.5 py-1.5 text-xs text-mist"
                 >
                   {p}
                 </span>

@@ -20,7 +20,7 @@ export function SiteHeader() {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition duration-300",
         scrolled
-          ? "border-b border-line bg-ink/85 backdrop-blur-xl"
+          ? "border-b border-line bg-ink/90 backdrop-blur-xl"
           : "bg-transparent",
       )}
     >
@@ -39,7 +39,7 @@ export function SiteHeader() {
             <a
               key={s.id}
               href={`#${s.id}`}
-              className="rounded-lg px-2.5 py-1.5 text-xs text-mist transition hover:bg-white/5 hover:text-ivory"
+              className="rounded-lg px-2.5 py-1.5 text-xs text-mist transition hover:bg-black/[0.04] hover:text-ivory"
             >
               {s.label}
             </a>
@@ -64,7 +64,7 @@ export function SiteHeader() {
               <a
                 key={s.id}
                 href={`#${s.id}`}
-                className="rounded-lg px-3 py-2 text-sm text-mist hover:bg-white/5 hover:text-ivory"
+                className="rounded-lg px-3 py-2 text-sm text-mist hover:bg-black/[0.04] hover:text-ivory"
                 onClick={() => setOpen(false)}
               >
                 {s.label}

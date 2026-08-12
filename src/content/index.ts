@@ -3,6 +3,7 @@ export {
   navSections,
   heroContent,
   overviewContent,
+  toolsCurriculum,
   programmeOutputs,
   finalCta,
 } from "./site";

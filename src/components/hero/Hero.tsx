@@ -17,7 +17,7 @@ export function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden pt-24"
     >
       <HeroScene />
-      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(120deg,rgba(45,212,191,0.08),transparent_42%,rgba(91,143,212,0.1))]" />
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(120deg,rgba(15,143,132,0.08),transparent_42%,rgba(47,111,181,0.1))]" />
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-24 pt-10">
         <motion.p
@@ -56,7 +56,7 @@ export function Hero() {
           {heroContent.badges.map((badge) => (
             <span
               key={badge}
-              className="rounded-full border border-line bg-white/5 px-3.5 py-1.5 text-xs font-medium text-champagne-soft"
+              className="rounded-full border border-line bg-white/80 px-3.5 py-1.5 text-xs font-medium text-champagne"
             >
               {badge}
             </span>

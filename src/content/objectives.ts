@@ -8,6 +8,26 @@ export type LearningObjective = {
 
 export const learningObjectives: LearningObjective[] = [
   {
+    id: "prompts",
+    objective:
+      "Create effective prompts using prompt engineering for project agent workflows.",
+    sourceUseCase: "Enabling skill across all use cases",
+    practice:
+      "Write role, context, constraint, and output-format prompts for BRD, knowledge Q&A, impact, and decks.",
+    expectedOutcome:
+      "A reusable prompt pack learners can apply in Cursor AI, Copilot, and agent builders.",
+  },
+  {
+    id: "toolchain",
+    objective:
+      "Use Cursor AI, GitHub, Copilot, Jira, and Confluence as the delivery toolchain for CAIPM labs.",
+    sourceUseCase: "Enabling skill across all use cases",
+    practice:
+      "Iterate prompts in Cursor AI, version artefacts in GitHub, build with Copilot/Copilot Studio, and pull project context from Jira/Confluence.",
+    expectedOutcome:
+      "A working lab setup and GitHub folder of prompts, samples, and outputs.",
+  },
+  {
     id: "brd",
     objective:
       "Practically demonstrate Project BRD Creation from multi-session requirement-gathering transcripts.",
@@ -15,12 +35,12 @@ export const learningObjectives: LearningObjective[] = [
     practice:
       "Capture/consolidate transcripts, analyse discussions, and generate a structured BRD in a predefined format.",
     expectedOutcome:
-      "A structured BRD draft produced with Copilot Studio and/or Rovo Studio Agents.",
+      "A structured BRD draft produced with Copilot Studio / Copilot and prompt support from Cursor AI.",
   },
   {
     id: "knowledge",
     objective:
-      "Practically demonstrate a Project Knowledge Agent across SharePoint, Teams, meeting notes, and governance/project documents.",
+      "Practically demonstrate a Project Knowledge Agent across SharePoint, Teams, meeting notes, governance docs, and Jira/Confluence where applicable.",
     sourceUseCase: "Use Case 2 — Project Knowledge Agent",
     practice:
       "Build and test an agent that answers project-specific questions without manual multi-source search.",
